@@ -447,16 +447,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B01. Biomoléculas
 
-- [ ] B01.01 El agua y las sales minerales
-- [ ] B01.02 Glúcidos
-- [ ] B01.03 Lípidos
-- [ ] B01.04 Aminoácidos y proteínas
-- [ ] B01.05 Niveles de estructura de las proteínas
-- [ ] B01.06 Enzimas y vitaminas
-- [ ] B01.07 Nucleótidos y ácidos nucleicos
-- [ ] B01.08 Estructura del ADN y del ARN
-- [ ] B01.09 Interacciones débiles y reconocimiento molecular
-- [ ] B01.10 Origen químico de la vida
+- [x] B01.01 El agua y las sales minerales
+- [x] B01.02 Glúcidos
+- [x] B01.03 Lípidos
+- [x] B01.04 Aminoácidos y proteínas
+- [x] B01.05 Niveles de estructura de las proteínas
+- [x] B01.06 Enzimas y vitaminas
+- [x] B01.07 Nucleótidos y ácidos nucleicos
+- [x] B01.08 Estructura del ADN y del ARN
+- [x] B01.09 Interacciones débiles y reconocimiento molecular
+- [x] B01.10 Origen químico de la vida
 
 ### B02. Biología molecular
 
