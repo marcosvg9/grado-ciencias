@@ -34,7 +34,7 @@ r`Un fluido en reposo no aguanta esfuerzos de lado: si se le empuja en paralelo,
 r`En una prensa hidráulica, la presión que hace el pistón pequeño llega al grande:`,
 {f:r`\frac{F_1}{A_1}=\frac{F_2}{A_2}\qquad\qquad F_2=F_1\,\frac{A_2}{A_1}`},
 {figura:esquema({alto:250,titulo:'Prensa hidráulica con un pistón estrecho y otro ancho',piezas:[
-['trazo','M130 90V215H430V90H290V170H170V90',{color:'var(--gris)',grosor:3}],['trazo','M132 122H168V172H292V122H428V213H132Z',{color:'var(--c1)',relleno:'var(--c1)',grosor:1}],
+['trazo','M130 90V215H430V90M290 90V170H170V90',{color:'var(--gris)',grosor:3}],['trazo','M132 122H168V172H292V122H428V213H132Z',{color:'var(--c1)',relleno:'var(--c1)',grosor:1}],
 ['linea',132,118,168,118,{color:'var(--tinta)',grosor:7}],['linea',292,118,428,118,{color:'var(--tinta)',grosor:7}],
 ['flecha',150,62,150,110,'',{color:'var(--c2)'}],['texto',150,50,'**F**_{1}',{ancla:'middle'}],['flecha',360,112,360,40,'',{color:'var(--c2)'}],['texto',376,48,'**F**_{2}',{ancla:'start'}],
 ['texto',122,122,'A_{1}',{ancla:'end'}],['texto',440,122,'A_{2}',{ancla:'start'}]]}),pie:'La presión es la misma en los dos pistones. La fuerza es mayor en el más ancho.'},
