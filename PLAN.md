@@ -63,18 +63,18 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F03. Dinámica y gravitación
 
-- [ ] F03.01 Leyes de Newton
-- [ ] F03.02 Diagramas de fuerzas: peso, normal y tensión
-- [ ] F03.03 Rozamiento y fuerzas de arrastre
-- [ ] F03.04 Dinámica del movimiento circular
-- [ ] F03.05 Fuerzas de inercia
-- [ ] F03.06 Momento lineal, choques y centro de masas
-- [ ] F03.07 Momento angular y momento de una fuerza
-- [ ] F03.08 Rotación del sólido rígido
-- [ ] F03.09 Equilibrio y estática
-- [ ] F03.10 Gravitación universal y campo gravitatorio
-- [ ] F03.11 Leyes de Kepler y órbitas
-- [ ] F03.12 Mareas, trompos y tensor de inercia
+- [x] F03.01 Leyes de Newton
+- [x] F03.02 Diagramas de fuerzas: peso, normal y tensión
+- [x] F03.03 Rozamiento y fuerzas de arrastre
+- [x] F03.04 Dinámica del movimiento circular
+- [x] F03.05 Fuerzas de inercia
+- [x] F03.06 Momento lineal, choques y centro de masas
+- [x] F03.07 Momento angular y momento de una fuerza
+- [x] F03.08 Rotación del sólido rígido
+- [x] F03.09 Equilibrio y estática
+- [x] F03.10 Gravitación universal y campo gravitatorio
+- [x] F03.11 Leyes de Kepler y órbitas
+- [x] F03.12 Mareas, trompos y tensor de inercia
 
 ### F04. Trabajo y energía
 

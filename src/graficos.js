@@ -63,12 +63,12 @@ function grafica({x,y,ejeX,ejeY,series,marcas=[],titulo,alto=300,ancho=560,igual
 /* Esquema con vectores. piezas es una lista de:
    ['linea',x1,y1,x2,y2,{color,raya}]      ['flecha',x1,y1,x2,y2,texto,{color,dx,dy}]
    ['circulo',x,y,r,{color,relleno}]       ['arco',x,y,r,gradosDesde,gradosHasta,texto]
-   ['trazo',d,{color,raya}]                ['texto',x,y,texto,{ancla,color}]
+   ['trazo',d,{color,raya,relleno}]                ['texto',x,y,texto,{ancla,color}]
    Coordenadas de pantalla: y crece hacia abajo. Los grados del arco crecen en sentido antihorario. */
 function esquema({ancho=560,alto=260,titulo,piezas}){
   const dibujar={
     linea:(x1,y1,x2,y2,o={})=>`<path d="M${x1} ${y1}L${x2} ${y2}" stroke="${o.color||'var(--borde)'}" stroke-width="${o.grosor||2}" fill="none"${o.raya?' stroke-dasharray="6 5"':''}/>`,
-    trazo:(d,o={})=>`<path d="${d}" stroke="${o.color||'var(--borde)'}" stroke-width="${o.grosor||2}" fill="none"${o.raya?' stroke-dasharray="6 5"':''}/>`,
+    trazo:(d,o={})=>`<path d="${d}" stroke="${o.color||'var(--borde)'}" stroke-width="${o.grosor||2}" fill="${o.relleno||'none'}"${o.relleno?' fill-opacity=".3"':''}${o.raya?' stroke-dasharray="6 5"':''}/>`,
     flecha(x1,y1,x2,y2,texto,o={}){
       const c=o.color||'var(--c1)',l=Math.hypot(x2-x1,y2-y1),ux=(x2-x1)/l,uy=(y2-y1)/l,bx=x2-ux*10,by=y2-uy*10,n=v=>v.toFixed(1)
       return `<path d="M${x1} ${y1}L${n(bx)} ${n(by)}" stroke="${c}" stroke-width="3"/><path d="M${x2} ${y2}L${n(bx-uy*5)} ${n(by+ux*5)}L${n(bx+uy*5)} ${n(by-ux*5)}Z" fill="${c}"/>`+
