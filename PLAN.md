@@ -157,16 +157,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F10. Óptica
 
-- [ ] F10.01 Naturaleza de la luz e índice de refracción
-- [ ] F10.02 Reflexión y refracción
-- [ ] F10.03 Espejos y lentes delgadas
-- [ ] F10.04 Instrumentos ópticos y el ojo
-- [ ] F10.05 Aberraciones y sistemas de lentes
-- [ ] F10.06 Interferencia de la luz
-- [ ] F10.07 Difracción y poder de resolución
-- [ ] F10.08 Polarización
-- [ ] F10.09 Dispersión y color
-- [ ] F10.10 Láser, fibra y óptica moderna
+- [x] F10.01 Naturaleza de la luz e índice de refracción
+- [x] F10.02 Reflexión y refracción
+- [x] F10.03 Espejos y lentes delgadas
+- [x] F10.04 Instrumentos ópticos y el ojo
+- [x] F10.05 Aberraciones y sistemas de lentes
+- [x] F10.06 Interferencia de la luz
+- [x] F10.07 Difracción y poder de resolución
+- [x] F10.08 Polarización
+- [x] F10.09 Dispersión y color
+- [x] F10.10 Láser, fibra y óptica moderna
 
 ### F11. Electromagnetismo
 
