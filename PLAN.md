@@ -78,16 +78,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F04. Trabajo y energía
 
-- [ ] F04.01 Trabajo de una fuerza
-- [ ] F04.02 Energía cinética y teorema del trabajo y la energía
-- [ ] F04.03 Fuerzas conservativas y energía potencial
-- [ ] F04.04 Conservación de la energía mecánica
-- [ ] F04.05 Rozamiento y disipación
-- [ ] F04.06 Potencia y rendimiento
-- [ ] F04.07 Diagramas de energía y estabilidad
-- [ ] F04.08 Energía en los choques
-- [ ] F04.09 Energía de rotación y rodadura
-- [ ] F04.10 Energía potencial gravitatoria y velocidad de escape
+- [x] F04.01 Trabajo de una fuerza
+- [x] F04.02 Energía cinética y teorema del trabajo y la energía
+- [x] F04.03 Fuerzas conservativas y energía potencial
+- [x] F04.04 Conservación de la energía mecánica
+- [x] F04.05 Rozamiento y disipación
+- [x] F04.06 Potencia y rendimiento
+- [x] F04.07 Diagramas de energía y estabilidad
+- [x] F04.08 Energía en los choques
+- [x] F04.09 Energía de rotación y rodadura
+- [x] F04.10 Energía potencial gravitatoria y velocidad de escape
 
 ### F05. Mecánica analítica
 
