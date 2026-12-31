@@ -528,17 +528,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B07. Inmunología
 
-- [ ] B07.01 Barreras e inmunidad innata
-- [ ] B07.02 Inflamación y complemento
-- [ ] B07.03 Órganos y células del sistema inmunitario
-- [ ] B07.04 Anticuerpos
-- [ ] B07.05 Generación de la diversidad de receptores
-- [ ] B07.06 Complejo mayor de histocompatibilidad y presentación de antígenos
-- [ ] B07.07 Linfocitos T
-- [ ] B07.08 Linfocitos B y memoria inmunitaria
-- [ ] B07.09 Vacunas
-- [ ] B07.10 Alergia, autoinmunidad, inmunodeficiencia y trasplantes
-- [ ] B07.11 Inmunoterapia y técnicas inmunológicas
+- [x] B07.01 Barreras e inmunidad innata
+- [x] B07.02 Inflamación y complemento
+- [x] B07.03 Órganos y células del sistema inmunitario
+- [x] B07.04 Anticuerpos
+- [x] B07.05 Generación de la diversidad de receptores
+- [x] B07.06 Complejo mayor de histocompatibilidad y presentación de antígenos
+- [x] B07.07 Linfocitos T
+- [x] B07.08 Linfocitos B y memoria inmunitaria
+- [x] B07.09 Vacunas
+- [x] B07.10 Alergia, autoinmunidad, inmunodeficiencia y trasplantes
+- [x] B07.11 Inmunoterapia y técnicas inmunológicas
 
 ### B08. Botánica
 
