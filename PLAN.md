@@ -104,16 +104,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F06. Fluidos
 
-- [ ] F06.01 Densidad, presión y principio de Pascal
-- [ ] F06.02 Presión hidrostática y manómetros
-- [ ] F06.03 Empuje y principio de Arquímedes
-- [ ] F06.04 Tensión superficial y capilaridad
-- [ ] F06.05 Caudal y ecuación de continuidad
-- [ ] F06.06 Ecuación de Bernoulli
-- [ ] F06.07 Viscosidad y ley de Poiseuille
-- [ ] F06.08 Número de Reynolds y turbulencia
-- [ ] F06.09 Ecuaciones de Euler y de Navier-Stokes
-- [ ] F06.10 Capa límite, arrastre y sustentación
+- [x] F06.01 Densidad, presión y principio de Pascal
+- [x] F06.02 Presión hidrostática y manómetros
+- [x] F06.03 Empuje y principio de Arquímedes
+- [x] F06.04 Tensión superficial y capilaridad
+- [x] F06.05 Caudal y ecuación de continuidad
+- [x] F06.06 Ecuación de Bernoulli
+- [x] F06.07 Viscosidad y ley de Poiseuille
+- [x] F06.08 Número de Reynolds y turbulencia
+- [x] F06.09 Ecuaciones de Euler y de Navier-Stokes
+- [x] F06.10 Capa límite, arrastre y sustentación
 
 ### F07. Termodinámica
 

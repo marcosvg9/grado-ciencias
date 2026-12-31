@@ -4,7 +4,7 @@ Web de estudio en español, con tres secciones y nivel de carrera universitaria.
 
 ## Qué hay
 
-- Bloques terminados: F01, Magnitudes y medida, y F02, Cinemática, con diez fichas cada uno, F03, Dinámica y gravitación, con doce, y F04, Trabajo y energía, con diez. El resto del plan aparece en la web como pendiente.
+- Bloques terminados: F01, Magnitudes y medida, y F02, Cinemática, con diez fichas cada uno, F03, Dinámica y gravitación, con doce, y F04, Trabajo y energía, y F06, Fluidos, con diez cada uno. El resto del plan aparece en la web como pendiente.
 - Tres niveles en cada ficha (base, intermedio y carrera). Se elige hasta cuál estudiar.
 - Ejemplo resuelto, ejercicios que se corrigen solos, con pista y solución, y test en cada ficha.
 - Laboratorios interactivos.
