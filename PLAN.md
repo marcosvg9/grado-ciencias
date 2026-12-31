@@ -489,16 +489,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B04. Genética y genómica
 
-- [ ] B04.01 Meiosis y reproducción sexual
-- [ ] B04.02 Leyes de Mendel
-- [ ] B04.03 Extensiones del mendelismo
-- [ ] B04.04 Herencia ligada al sexo y árboles genealógicos
-- [ ] B04.05 Ligamiento y mapas genéticos
-- [ ] B04.06 Alteraciones cromosómicas
-- [ ] B04.07 Genética cuantitativa
-- [ ] B04.08 Genética de poblaciones
-- [ ] B04.09 Genomas y secuenciación
-- [ ] B04.10 Genómica funcional y estudios de asociación
+- [x] B04.01 Meiosis y reproducción sexual
+- [x] B04.02 Leyes de Mendel
+- [x] B04.03 Extensiones del mendelismo
+- [x] B04.04 Herencia ligada al sexo y árboles genealógicos
+- [x] B04.05 Ligamiento y mapas genéticos
+- [x] B04.06 Alteraciones cromosómicas
+- [x] B04.07 Genética cuantitativa
+- [x] B04.08 Genética de poblaciones
+- [x] B04.09 Genomas y secuenciación
+- [x] B04.10 Genómica funcional y estudios de asociación
 
 ### B05. Evolución
 
