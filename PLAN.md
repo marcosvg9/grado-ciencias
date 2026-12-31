@@ -267,16 +267,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q01. Estructura atómica
 
-- [ ] Q01.01 Del átomo de Dalton al núcleo de Rutherford
-- [ ] Q01.02 Número atómico, isótopos y masa atómica
-- [ ] Q01.03 Espectros y modelo de Bohr
-- [ ] Q01.04 Orbitales y números cuánticos
-- [ ] Q01.05 Configuración electrónica
-- [ ] Q01.06 Carga nuclear efectiva y apantallamiento
-- [ ] Q01.07 Espines, multiplicidad y términos espectroscópicos
-- [ ] Q01.08 Espectroscopia atómica y fotoelectrónica
-- [ ] Q01.09 Radioisótopos y sus usos en química
-- [ ] Q01.10 Origen y abundancia de los elementos
+- [x] Q01.01 Del átomo de Dalton al núcleo de Rutherford
+- [x] Q01.02 Número atómico, isótopos y masa atómica
+- [x] Q01.03 Espectros y modelo de Bohr
+- [x] Q01.04 Orbitales y números cuánticos
+- [x] Q01.05 Configuración electrónica
+- [x] Q01.06 Carga nuclear efectiva y apantallamiento
+- [x] Q01.07 Espines, multiplicidad y términos espectroscópicos
+- [x] Q01.08 Espectroscopia atómica y fotoelectrónica
+- [x] Q01.09 Radioisótopos y sus usos en química
+- [x] Q01.10 Origen y abundancia de los elementos
 
 ### Q02. Tabla periódica
 
