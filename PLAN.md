@@ -170,18 +170,18 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F11. Electromagnetismo
 
-- [ ] F11.01 Carga eléctrica y ley de Coulomb
-- [ ] F11.02 Campo eléctrico y ley de Gauss
-- [ ] F11.03 Potencial eléctrico
-- [ ] F11.04 Conductores, condensadores y dieléctricos
-- [ ] F11.05 Corriente, resistencia y circuitos de corriente continua
-- [ ] F11.06 Campo magnético y fuerza de Lorentz
-- [ ] F11.07 Fuentes del campo magnético y ley de Ampère
-- [ ] F11.08 Inducción electromagnética
-- [ ] F11.09 Circuitos de corriente alterna
-- [ ] F11.10 Magnetismo en la materia
-- [ ] F11.11 Ecuaciones de Maxwell
-- [ ] F11.12 Ondas electromagnéticas y radiación
+- [x] F11.01 Carga eléctrica y ley de Coulomb
+- [x] F11.02 Campo eléctrico y ley de Gauss
+- [x] F11.03 Potencial eléctrico
+- [x] F11.04 Conductores, condensadores y dieléctricos
+- [x] F11.05 Corriente, resistencia y circuitos de corriente continua
+- [x] F11.06 Campo magnético y fuerza de Lorentz
+- [x] F11.07 Fuentes del campo magnético y ley de Ampère
+- [x] F11.08 Inducción electromagnética
+- [x] F11.09 Circuitos de corriente alterna
+- [x] F11.10 Magnetismo en la materia
+- [x] F11.11 Ecuaciones de Maxwell
+- [x] F11.12 Ondas electromagnéticas y radiación
 
 ### F12. Relatividad
 
