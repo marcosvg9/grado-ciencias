@@ -104,30 +104,30 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F06. Fluidos
 
-- [ ] F06.01 Densidad, presión y principio de Pascal
-- [ ] F06.02 Presión hidrostática y manómetros
-- [ ] F06.03 Empuje y principio de Arquímedes
-- [ ] F06.04 Tensión superficial y capilaridad
-- [ ] F06.05 Caudal y ecuación de continuidad
-- [ ] F06.06 Ecuación de Bernoulli
-- [ ] F06.07 Viscosidad y ley de Poiseuille
-- [ ] F06.08 Número de Reynolds y turbulencia
-- [ ] F06.09 Ecuaciones de Euler y de Navier-Stokes
-- [ ] F06.10 Capa límite, arrastre y sustentación
+- [x] F06.01 Densidad, presión y principio de Pascal
+- [x] F06.02 Presión hidrostática y manómetros
+- [x] F06.03 Empuje y principio de Arquímedes
+- [x] F06.04 Tensión superficial y capilaridad
+- [x] F06.05 Caudal y ecuación de continuidad
+- [x] F06.06 Ecuación de Bernoulli
+- [x] F06.07 Viscosidad y ley de Poiseuille
+- [x] F06.08 Número de Reynolds y turbulencia
+- [x] F06.09 Ecuaciones de Euler y de Navier-Stokes
+- [x] F06.10 Capa límite, arrastre y sustentación
 
 ### F07. Termodinámica
 
-- [ ] F07.01 Temperatura, equilibrio térmico y termómetros
-- [ ] F07.02 Dilatación y ecuación de estado del gas ideal
-- [ ] F07.03 Calor, calor específico y cambios de fase
-- [ ] F07.04 Conducción, convección y radiación
-- [ ] F07.05 Primer principio y energía interna
-- [ ] F07.06 Procesos de un gas ideal
-- [ ] F07.07 Segundo principio y máquinas térmicas
-- [ ] F07.08 Ciclo de Carnot y ciclos reales
-- [ ] F07.09 Entropía
-- [ ] F07.10 Potenciales termodinámicos y relaciones de Maxwell
-- [ ] F07.11 Gases reales, transiciones de fase y tercer principio
+- [x] F07.01 Temperatura, equilibrio térmico y termómetros
+- [x] F07.02 Dilatación y ecuación de estado del gas ideal
+- [x] F07.03 Calor, calor específico y cambios de fase
+- [x] F07.04 Conducción, convección y radiación
+- [x] F07.05 Primer principio y energía interna
+- [x] F07.06 Procesos de un gas ideal
+- [x] F07.07 Segundo principio y máquinas térmicas
+- [x] F07.08 Ciclo de Carnot y ciclos reales
+- [x] F07.09 Entropía
+- [x] F07.10 Potenciales termodinámicos y relaciones de Maxwell
+- [x] F07.11 Gases reales, transiciones de fase y tercer principio
 
 ### F08. Física estadística
 
@@ -144,44 +144,44 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F09. Ondas y acústica
 
-- [ ] F09.01 Movimiento armónico simple
-- [ ] F09.02 Oscilaciones amortiguadas y forzadas
-- [ ] F09.03 Resonancia
-- [ ] F09.04 Ondas viajeras y ecuación de onda
-- [ ] F09.05 Energía e intensidad de una onda
-- [ ] F09.06 Superposición, interferencias y pulsaciones
-- [ ] F09.07 Ondas estacionarias
-- [ ] F09.08 Análisis de Fourier, paquetes de ondas y dispersión
-- [ ] F09.09 Sonido: velocidad, nivel sonoro y audición
-- [ ] F09.10 Efecto Doppler y ondas de choque
+- [x] F09.01 Movimiento armónico simple
+- [x] F09.02 Oscilaciones amortiguadas y forzadas
+- [x] F09.03 Resonancia
+- [x] F09.04 Ondas viajeras y ecuación de onda
+- [x] F09.05 Energía e intensidad de una onda
+- [x] F09.06 Superposición, interferencias y pulsaciones
+- [x] F09.07 Ondas estacionarias
+- [x] F09.08 Análisis de Fourier, paquetes de ondas y dispersión
+- [x] F09.09 Sonido: velocidad, nivel sonoro y audición
+- [x] F09.10 Efecto Doppler y ondas de choque
 
 ### F10. Óptica
 
-- [ ] F10.01 Naturaleza de la luz e índice de refracción
-- [ ] F10.02 Reflexión y refracción
-- [ ] F10.03 Espejos y lentes delgadas
-- [ ] F10.04 Instrumentos ópticos y el ojo
-- [ ] F10.05 Aberraciones y sistemas de lentes
-- [ ] F10.06 Interferencia de la luz
-- [ ] F10.07 Difracción y poder de resolución
-- [ ] F10.08 Polarización
-- [ ] F10.09 Dispersión y color
-- [ ] F10.10 Láser, fibra y óptica moderna
+- [x] F10.01 Naturaleza de la luz e índice de refracción
+- [x] F10.02 Reflexión y refracción
+- [x] F10.03 Espejos y lentes delgadas
+- [x] F10.04 Instrumentos ópticos y el ojo
+- [x] F10.05 Aberraciones y sistemas de lentes
+- [x] F10.06 Interferencia de la luz
+- [x] F10.07 Difracción y poder de resolución
+- [x] F10.08 Polarización
+- [x] F10.09 Dispersión y color
+- [x] F10.10 Láser, fibra y óptica moderna
 
 ### F11. Electromagnetismo
 
-- [ ] F11.01 Carga eléctrica y ley de Coulomb
-- [ ] F11.02 Campo eléctrico y ley de Gauss
-- [ ] F11.03 Potencial eléctrico
-- [ ] F11.04 Conductores, condensadores y dieléctricos
-- [ ] F11.05 Corriente, resistencia y circuitos de corriente continua
-- [ ] F11.06 Campo magnético y fuerza de Lorentz
-- [ ] F11.07 Fuentes del campo magnético y ley de Ampère
-- [ ] F11.08 Inducción electromagnética
-- [ ] F11.09 Circuitos de corriente alterna
-- [ ] F11.10 Magnetismo en la materia
-- [ ] F11.11 Ecuaciones de Maxwell
-- [ ] F11.12 Ondas electromagnéticas y radiación
+- [x] F11.01 Carga eléctrica y ley de Coulomb
+- [x] F11.02 Campo eléctrico y ley de Gauss
+- [x] F11.03 Potencial eléctrico
+- [x] F11.04 Conductores, condensadores y dieléctricos
+- [x] F11.05 Corriente, resistencia y circuitos de corriente continua
+- [x] F11.06 Campo magnético y fuerza de Lorentz
+- [x] F11.07 Fuentes del campo magnético y ley de Ampère
+- [x] F11.08 Inducción electromagnética
+- [x] F11.09 Circuitos de corriente alterna
+- [x] F11.10 Magnetismo en la materia
+- [x] F11.11 Ecuaciones de Maxwell
+- [x] F11.12 Ondas electromagnéticas y radiación
 
 ### F12. Relatividad
 

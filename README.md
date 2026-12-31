@@ -4,8 +4,8 @@ Web de estudio en español, con tres secciones y nivel de carrera universitaria.
 
 ## Qué hay
 
-- Bloques terminados: F01, Magnitudes y medida, y F02, Cinemática, con diez fichas cada uno, F03, Dinámica y gravitación, con doce, y F04, Trabajo y energía, con diez. El resto del plan aparece en la web como pendiente.
-- Biología, bloques terminados: B01, B02, B03, B04, B05, B07.
+- Bloques terminados: F01, Magnitudes y medida, y F02, Cinemática, con diez fichas cada uno, F03, Dinámica y gravitación, con doce, F04, Trabajo y energía, F06, Fluidos, F09, Ondas y acústica, y F10, Óptica, con diez cada uno, F07, Termodinámica, con once, y F11, Electromagnetismo, con doce. El resto del plan aparece en la web como pendiente.
+- Biología, bloques terminados: B01, Biomoléculas, B02, Biología molecular, B04, Genética y genómica, y B05, Evolución, con diez fichas cada uno, B03, Célula, metabolismo e histología, con doce, y B07, Inmunología, con once.
 - Tres niveles en cada ficha (base, intermedio y carrera). Se elige hasta cuál estudiar.
 - Ejemplo resuelto, ejercicios que se corrigen solos, con pista y solución, y test en cada ficha.
 - Laboratorios interactivos.
