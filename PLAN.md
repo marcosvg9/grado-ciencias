@@ -333,17 +333,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q06. Química física
 
-- [ ] Q06.01 Calor de reacción, entalpía y ley de Hess
-- [ ] Q06.02 Entropía y energía de Gibbs
-- [ ] Q06.03 Potencial químico y actividad
-- [ ] Q06.04 Velocidad de reacción y orden
-- [ ] Q06.05 Dependencia con la temperatura y ecuación de Arrhenius
-- [ ] Q06.06 Mecanismos de reacción
-- [ ] Q06.07 Catálisis
-- [ ] Q06.08 Teoría del estado de transición
-- [ ] Q06.09 Superficies y adsorción
-- [ ] Q06.10 Fotoquímica
-- [ ] Q06.11 Química cuántica y métodos computacionales
+- [x] Q06.01 Calor de reacción, entalpía y ley de Hess
+- [x] Q06.02 Entropía y energía de Gibbs
+- [x] Q06.03 Potencial químico y actividad
+- [x] Q06.04 Velocidad de reacción y orden
+- [x] Q06.05 Dependencia con la temperatura y ecuación de Arrhenius
+- [x] Q06.06 Mecanismos de reacción
+- [x] Q06.07 Catálisis
+- [x] Q06.08 Teoría del estado de transición
+- [x] Q06.09 Superficies y adsorción
+- [x] Q06.10 Fotoquímica
+- [x] Q06.11 Química cuántica y métodos computacionales
 
 ### Q07. Equilibrio, ácidos y bases
 
