@@ -83,7 +83,7 @@ const cria={
 laboratorio('seleccion-artificial',{
   titulo:'Criar solo a los mejores',
   texto:'Un carácter con media 100. En cada generación se reproducen solo los que quedan a la derecha de la línea. Se supone que la variación genética no se agota, algo que solo vale durante unas cuantas generaciones.',
-  fichas:['B04.07'],
+  fichas:['B04.07','B05.02'],
   probar:['Pon la heredabilidad a cero. ¿Sirve de algo elegir a los mejores?','Compara elegir el 50 % y el 5 %. ¿Se gana diez veces más?','¿Cuántas generaciones hacen falta para subir una desviación típica?'],
   modelo:cria,
   montar(host){

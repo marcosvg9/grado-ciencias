@@ -502,16 +502,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B05. Evolución
 
-- [ ] B05.01 Pruebas de la evolución
-- [ ] B05.02 Selección natural y eficacia biológica
-- [ ] B05.03 Deriva, mutación y flujo génico
-- [ ] B05.04 Adaptación y sus límites
-- [ ] B05.05 Selección sexual y de parentesco
-- [ ] B05.06 Especiación
-- [ ] B05.07 Filogenias
-- [ ] B05.08 Evolución molecular y reloj molecular
-- [ ] B05.09 Historia de la vida y extinciones
-- [ ] B05.10 Evolución humana
+- [x] B05.01 Pruebas de la evolución
+- [x] B05.02 Selección natural y eficacia biológica
+- [x] B05.03 Deriva, mutación y flujo génico
+- [x] B05.04 Adaptación y sus límites
+- [x] B05.05 Selección sexual y de parentesco
+- [x] B05.06 Especiación
+- [x] B05.07 Filogenias
+- [x] B05.08 Evolución molecular y reloj molecular
+- [x] B05.09 Historia de la vida y extinciones
+- [x] B05.10 Evolución humana
 
 ### B06. Microbiología
 
