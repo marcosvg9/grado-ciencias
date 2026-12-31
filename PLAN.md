@@ -37,16 +37,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F01. Magnitudes y medida
 
-- [ ] F01.01 Magnitudes físicas y Sistema Internacional
-- [ ] F01.02 Cambios de unidades, notación científica y órdenes de magnitud
-- [ ] F01.03 Análisis dimensional
-- [ ] F01.04 Exactitud, precisión y cifras significativas
-- [ ] F01.05 Incertidumbre y su propagación
-- [ ] F01.06 Medidas repetidas: media, desviación típica y error de la media
-- [ ] F01.07 Gráficas y ajuste de una recta a los datos
-- [ ] F01.08 Magnitudes escalares y vectoriales
-- [ ] F01.09 Modelos físicos, leyes y límites de validez
-- [ ] F01.10 Constantes fundamentales y definición actual de las unidades
+- [x] F01.01 Magnitudes físicas y Sistema Internacional
+- [x] F01.02 Cambios de unidades, notación científica y órdenes de magnitud
+- [x] F01.03 Análisis dimensional
+- [x] F01.04 Exactitud, precisión y cifras significativas
+- [x] F01.05 Incertidumbre y su propagación
+- [x] F01.06 Medidas repetidas: media, desviación típica y error de la media
+- [x] F01.07 Gráficas y ajuste de una recta a los datos
+- [x] F01.08 Magnitudes escalares y vectoriales
+- [x] F01.09 Modelos físicos, leyes y límites de validez
+- [x] F01.10 Constantes fundamentales y definición actual de las unidades
 
 ### F02. Cinemática
 
