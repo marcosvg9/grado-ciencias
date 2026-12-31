@@ -320,16 +320,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q05. Estequiometría
 
-- [ ] Q05.01 Cantidad de sustancia y masa molar
-- [ ] Q05.02 Composición centesimal y fórmula empírica
-- [ ] Q05.03 Ecuaciones químicas y ajuste
-- [ ] Q05.04 Cálculos con masas, volúmenes y disoluciones
-- [ ] Q05.05 Reactivo limitante
-- [ ] Q05.06 Rendimiento y pureza
-- [ ] Q05.07 Reacciones de precipitación
-- [ ] Q05.08 Reacciones ácido-base y valoraciones
-- [ ] Q05.09 Reacciones consecutivas y mezclas
-- [ ] Q05.10 Economía atómica y química verde
+- [x] Q05.01 Cantidad de sustancia y masa molar
+- [x] Q05.02 Composición centesimal y fórmula empírica
+- [x] Q05.03 Ecuaciones químicas y ajuste
+- [x] Q05.04 Cálculos con masas, volúmenes y disoluciones
+- [x] Q05.05 Reactivo limitante
+- [x] Q05.06 Rendimiento y pureza
+- [x] Q05.07 Reacciones de precipitación
+- [x] Q05.08 Reacciones ácido-base y valoraciones
+- [x] Q05.09 Reacciones consecutivas y mezclas
+- [x] Q05.10 Economía atómica y química verde
 
 ### Q06. Química física
 
