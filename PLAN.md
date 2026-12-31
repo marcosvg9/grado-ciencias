@@ -293,16 +293,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q03. Enlace químico
 
-- [ ] Q03.01 Por qué se enlazan los átomos
-- [ ] Q03.02 Enlace iónico y energía de red
-- [ ] Q03.03 Enlace covalente y estructuras de Lewis
-- [ ] Q03.04 Geometría molecular y modelo RPECV
-- [ ] Q03.05 Polaridad y momento dipolar
-- [ ] Q03.06 Enlace de valencia e hibridación
-- [ ] Q03.07 Orbitales moleculares
-- [ ] Q03.08 Resonancia y deslocalización
-- [ ] Q03.09 Enlace metálico y teoría de bandas
-- [ ] Q03.10 Fuerzas intermoleculares y enlace de hidrógeno
+- [x] Q03.01 Por qué se enlazan los átomos
+- [x] Q03.02 Enlace iónico y energía de red
+- [x] Q03.03 Enlace covalente y estructuras de Lewis
+- [x] Q03.04 Geometría molecular y modelo RPECV
+- [x] Q03.05 Polaridad y momento dipolar
+- [x] Q03.06 Enlace de valencia e hibridación
+- [x] Q03.07 Orbitales moleculares
+- [x] Q03.08 Resonancia y deslocalización
+- [x] Q03.09 Enlace metálico y teoría de bandas
+- [x] Q03.10 Fuerzas intermoleculares y enlace de hidrógeno
 
 ### Q04. Estados de agregación y disoluciones
 
