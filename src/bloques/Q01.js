@@ -441,7 +441,9 @@ r`**Hacia abajo** se añade una capa entera. La carga efectiva cambia poco, pero
 {tabla:{cab:['Elemento','Li','Be','B','C','N','O','F'],filas:[[r`$Z^*$ del electrón externo, según Slater`,'1,30','1,95','2,60','3,25','3,90','4,55','5,20'],['Radio covalente (pm)','128','96','84','76','71','66','57']]}}]}],
 intermedio:[
 {t:'Las reglas de Slater',p:[
-r`Slater propuso en 1930 unas reglas para estimar $\sigma$. Se escriben los electrones por grupos: $(1s)(2s,2p)(3s,3p)(3d)(4s,4p)(4d)(4f)(5s,5p)\ldots$ Los de grupos más a la derecha no cuentan. Los demás tapan así:`,
+r`Slater propuso en 1930 unas reglas para estimar $\sigma$. Se escriben los electrones por grupos:`,
+{f:r`(1s)(2s,2p)(3s,3p)(3d)(4s,4p)(4d)(4f)(5s,5p)\ldots`},
+r`Los de grupos más a la derecha no cuentan. Los demás tapan así:`,
 {tabla:{cab:['Electrón estudiado','Mismo grupo',r`Capa $n-1$`,r`Capas $n-2$ y anteriores`],filas:[['s o p','0,35 cada uno (0,30 en el 1s)','0,85 cada uno','1 cada uno'],['d o f','0,35 cada uno','1 cada uno','1 cada uno']]}},
 r`Para un $3p$ del cloro, $(1s)^2(2s,2p)^8(3s,3p)^7$: $\sigma=6\cdot0,35+8\cdot0,85+2\cdot1=10,9$, y $Z^*=17-10,9=6,1$.`]},
 {t:'Penetración: por qué el 3s está por debajo del 3p',p:[

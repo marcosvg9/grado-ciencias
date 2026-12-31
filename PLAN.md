@@ -280,16 +280,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q02. Tabla periódica
 
-- [ ] Q02.01 Historia y organización de la tabla
-- [ ] Q02.02 Bloques, grupos y periodos
-- [ ] Q02.03 Radio atómico y radio iónico
-- [ ] Q02.04 Energía de ionización
-- [ ] Q02.05 Afinidad electrónica y electronegatividad
-- [ ] Q02.06 Metales, no metales y semimetales
-- [ ] Q02.07 Estados de oxidación y tendencias químicas
-- [ ] Q02.08 Formulación y nomenclatura inorgánica
-- [ ] Q02.09 Efectos relativistas y elementos superpesados
-- [ ] Q02.10 Escasez y ciclo de vida de los elementos
+- [x] Q02.01 Historia y organización de la tabla
+- [x] Q02.02 Bloques, grupos y periodos
+- [x] Q02.03 Radio atómico y radio iónico
+- [x] Q02.04 Energía de ionización
+- [x] Q02.05 Afinidad electrónica y electronegatividad
+- [x] Q02.06 Metales, no metales y semimetales
+- [x] Q02.07 Estados de oxidación y tendencias químicas
+- [x] Q02.08 Formulación y nomenclatura inorgánica
+- [x] Q02.09 Efectos relativistas y elementos superpesados
+- [x] Q02.10 Escasez y ciclo de vida de los elementos
 
 ### Q03. Enlace químico
 
