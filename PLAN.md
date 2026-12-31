@@ -144,16 +144,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F09. Ondas y acústica
 
-- [ ] F09.01 Movimiento armónico simple
-- [ ] F09.02 Oscilaciones amortiguadas y forzadas
-- [ ] F09.03 Resonancia
-- [ ] F09.04 Ondas viajeras y ecuación de onda
-- [ ] F09.05 Energía e intensidad de una onda
-- [ ] F09.06 Superposición, interferencias y pulsaciones
-- [ ] F09.07 Ondas estacionarias
-- [ ] F09.08 Análisis de Fourier, paquetes de ondas y dispersión
-- [ ] F09.09 Sonido: velocidad, nivel sonoro y audición
-- [ ] F09.10 Efecto Doppler y ondas de choque
+- [x] F09.01 Movimiento armónico simple
+- [x] F09.02 Oscilaciones amortiguadas y forzadas
+- [x] F09.03 Resonancia
+- [x] F09.04 Ondas viajeras y ecuación de onda
+- [x] F09.05 Energía e intensidad de una onda
+- [x] F09.06 Superposición, interferencias y pulsaciones
+- [x] F09.07 Ondas estacionarias
+- [x] F09.08 Análisis de Fourier, paquetes de ondas y dispersión
+- [x] F09.09 Sonido: velocidad, nivel sonoro y audición
+- [x] F09.10 Efecto Doppler y ondas de choque
 
 ### F10. Óptica
 
