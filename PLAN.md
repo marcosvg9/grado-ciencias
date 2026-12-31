@@ -460,17 +460,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B02. Biología molecular
 
-- [ ] B02.01 El flujo de la información genética
-- [ ] B02.02 Replicación del ADN
-- [ ] B02.03 Mutación y reparación del ADN
-- [ ] B02.04 Transcripción
-- [ ] B02.05 Maduración del ARN
-- [ ] B02.06 Código genético y traducción
-- [ ] B02.07 Plegamiento, modificación y degradación de proteínas
-- [ ] B02.08 Regulación génica en procariotas
-- [ ] B02.09 Regulación génica en eucariotas
-- [ ] B02.10 Epigenética y ARN no codificante
-- [ ] B02.11 Técnicas de biología molecular
+- [x] B02.01 El flujo de la información genética
+- [x] B02.02 Replicación del ADN
+- [x] B02.03 Mutación y reparación del ADN
+- [x] B02.04 Transcripción
+- [x] B02.05 Maduración del ARN
+- [x] B02.06 Código genético y traducción
+- [x] B02.07 Plegamiento, modificación y degradación de proteínas
+- [x] B02.08 Regulación génica en procariotas
+- [x] B02.09 Regulación génica en eucariotas
+- [x] B02.10 Epigenética y ARN no codificante
+- [x] B02.11 Técnicas de biología molecular
 
 ### B03. Célula, metabolismo e histología
 
