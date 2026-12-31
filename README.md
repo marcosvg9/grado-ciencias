@@ -1,0 +1,36 @@
+# Física, Química y Biología · Grado autodidacta
+
+Web de estudio en español, con tres secciones y nivel de carrera universitaria. El plan completo está en [PLAN.md](PLAN.md): 485 temas en 46 bloques y once rutas.
+
+## Qué hay
+
+- Bloque piloto terminado: F02, Cinemática, con diez fichas. El resto del plan aparece en la web como pendiente.
+- Tres niveles en cada ficha (base, intermedio y carrera). Se elige hasta cuál estudiar.
+- Ejemplo resuelto, ejercicios que se corrigen solos, con pista y solución, y test en cada ficha.
+- Laboratorios interactivos.
+- Rutas, buscador común, repaso espaciado, exámenes de bloque y de ruta, y copia de seguridad del progreso.
+
+## Uso local
+
+Hace falta Node 22. No hay dependencias que instalar.
+
+```
+node build.mjs     # genera index.html y dist/
+node check.mjs     # rehace las cuentas con unidades y comprueba fórmulas, fichas y secciones
+```
+
+`index.html` es la web completa en un solo archivo y se abre con doble clic. `dist/` es la versión ligera para publicar: carga cada bloque al abrirlo. Para usarla sin conexión hay un botón en «Mi progreso».
+
+## Publicación
+
+GitHub Actions comprueba cada subida a `main`. Si todo pasa y el repositorio es público, publica la web en GitHub Pages.
+
+## Escribir fichas
+
+El formato está en [PLANTILLA.md](PLANTILLA.md). Cada bloque es un archivo de `src/bloques/` y se publica entero o no se publica. Sus laboratorios van en `src/laboratorios/`, con un archivo `comprobar-` que los contrasta con soluciones exactas.
+
+El flujo «Revisar enlaces» prueba las direcciones externas el día 1 de cada mes.
+
+## Licencias de terceros
+
+Las fórmulas se dibujan con [KaTeX](https://katex.org), con licencia MIT. Está copiado en `vendor/katex`.

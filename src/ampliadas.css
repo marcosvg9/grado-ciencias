@@ -1,0 +1,119 @@
+/* Fichas ampliadas */
+.fa sub,.fa sup{display:inline;font:inherit;font-size:.72em;line-height:0;margin:0}
+.fa p{margin:14px 0}
+.fa h2{margin:0 0 14px;scroll-margin-top:64px}
+.fa h3{font:600 18px/1.4 system-ui;margin:28px 0 8px}
+.fa section{margin:52px 0 0;scroll-margin-top:64px}
+.fa section>label:first-child{color:var(--gris);margin-bottom:6px}
+.fa code{font:.9em ui-monospace,Menlo,monospace;background:var(--suave);border-radius:4px;padding:2px 5px;overflow-wrap:anywhere}
+.fa .clave{font-size:19px;line-height:1.6;padding:24px 28px;margin:0 0 20px}
+.fa .clave p{margin:8px 0 0}
+.fa .clave label{color:#ffd08a}
+.fa .datos{font-size:15px;line-height:1.7;margin:0 0 4px}
+.fa .indice{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0}
+.fa .indice button,.fa .suave{font:14px system-ui;border:1px solid var(--line);background:var(--papel);border-radius:7px;padding:8px 12px;color:var(--green)}
+.fa .indice button:hover,.fa .suave:hover{background:var(--suave)}
+.fa button:focus-visible,.fa input:focus-visible,.fa textarea:focus-visible,.fa summary:focus-visible{outline:3px solid #6b78e0;outline-offset:2px}
+.fa ul,.fa ol{padding-left:22px}
+.fa li{margin:6px 0}
+.fa .ancho{overflow-x:auto;margin:18px 0}
+.fa table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5;background:var(--papel);border:1px solid var(--line)}
+.fa th,.fa td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.fa th{font:600 13px/1.4 system-ui;background:var(--suave)}
+.fa td{font-variant-numeric:tabular-nums}
+.fa figure{margin:22px 0}
+.fa figure svg{display:block;width:100%;max-width:560px;margin:auto;color:var(--tinta);background:var(--papel);border:1px solid var(--line);border-radius:10px;font:600 14px system-ui}
+.fa figcaption,.fa .pie{font-size:14px;line-height:1.5;color:var(--gris);margin:8px 0 0}
+.fa .nota{background:var(--suave);border-radius:8px;padding:14px 18px}
+.fa .formal{border-top:1px solid var(--line);padding:14px 0}
+.fa .formal b{display:block}
+.fa .formal p{margin:4px 0 0;font-size:16px}
+.fa .pasos{list-style:none;padding:0;counter-reset:p}
+.fa .pasos li{counter-increment:p;position:relative;padding-left:44px;margin:18px 0}
+.fa .pasos li:before{content:counter(p);position:absolute;left:0;top:1px;width:28px;height:28px;border-radius:50%;background:#262c58;color:#ffd08a;font:600 14px/28px system-ui;text-align:center}
+.fa .pasos b{display:block}
+.fa .caja{background:var(--papel);border:1px solid var(--line);border-radius:8px;padding:20px 22px;margin:14px 0}
+.fa .caja>p:first-child{margin-top:0}
+.fa .respuesta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.fa .respuesta input{font:16px ui-monospace,Menlo,monospace;width:150px;padding:9px 11px;border:1px solid var(--borde);border-radius:7px;background:var(--campo)}
+.fa .btn{padding:10px 15px}
+.fa .veredicto{margin:10px 0 0;font-size:15px}
+.fa .veredicto:empty{display:none}
+.fa .bien{color:var(--bien);font-weight:600}
+.fa .mal{color:var(--mal);font-weight:600}
+.fa details{margin:10px 0}
+.fa details>:not(summary){margin-left:20px;margin-right:20px}
+.fa summary{font-size:16px;line-height:1.45}
+.fa summary strong{font-weight:600}
+.fa .caja details{border:0;margin:8px 0 0;background:none}
+.fa .caja summary{padding:6px 0;color:var(--green);font-size:15px;justify-content:flex-start;gap:10px}
+.fa .caja details>:not(summary){margin-left:0;margin-right:0}
+.fa .quiz h3{font-size:17px;margin:26px 0 10px}
+.fa .quiz h3:first-of-type{margin-top:12px}
+.fa .quiz .opcion{font-size:16px;line-height:1.45}
+.fa .quiz .opcion[aria-pressed=true]{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.fa .quiz button.btn{display:inline-block;width:auto;background:var(--boton);border:0;padding:12px 17px}
+.fa .quiz .porque{font-size:15px;margin:8px 0 0}
+.fa .fuentes{font-size:16px}
+@media(max-width:800px){
+.fa .clave{font-size:17px;padding:18px}
+.fa section{margin-top:42px}
+.fa .caja{padding:16px}
+.fa table{font-size:14px}
+.fa th,.fa td{padding:8px}
+.fa .respuesta input{width:130px}
+}
+.fa .actions button.suave{font:14px system-ui;padding:10px 13px}
+.fa .clave code{background:#ffffff1f;color:inherit}
+.fa .pregunta{font:italic 21px/1.45 Georgia;color:var(--gris);margin:-10px 0 22px}
+.fa .falta{color:var(--gris)}
+.fa dt{font-weight:600;margin-top:12px}.fa dd{margin:2px 0 0;font-size:16px;line-height:1.6}
+
+@media(max-width:800px){.fa .pregunta{font-size:18px}.hero h1 br{display:none}}
+/* Secciones: cada una tiñe sus códigos y sus bordes */
+.d-F{--green:var(--F)}.d-Q{--green:var(--Q)}.d-B{--green:var(--B)}
+details[class^=d-]{border-left:4px solid var(--green)}
+.tres{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:22px 0}
+.tres a{display:flex;flex-direction:column;gap:4px;background:var(--papel);border:1px solid var(--line);border-top:4px solid var(--green);border-radius:8px;padding:18px 20px;color:var(--tinta);font-weight:400}
+.tres strong{font:normal 25px Georgia}
+.tres span{color:var(--gris)}
+.tres a:hover{background:var(--suave);text-decoration:none}
+@media(max-width:800px){.tres{grid-template-columns:1fr;gap:8px}.tres a{padding:12px 16px}}
+/* Niveles */
+.elegir{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:22px 0 0;font:15px system-ui}
+.elegir b{margin-right:6px}
+.elegir button{border:1px solid var(--borde);background:var(--papel);border-radius:20px;padding:8px 16px;font:15px system-ui}
+.elegir button[aria-pressed=true]{background:var(--boton);border-color:var(--boton);color:#fff}
+.nivel{display:inline-block;font:600 12px/1 system-ui;border-radius:12px;padding:5px 9px;margin-right:4px;background:var(--suave)}
+.n-intermedio{box-shadow:inset 0 0 0 1px var(--borde)}
+.n-carrera{background:var(--tinta);color:var(--papel)}
+/* Fórmulas. Las anchas se deslizan dentro de su caja, sin ensanchar la página */
+.formula{overflow-x:auto;overflow-y:hidden;margin:16px 0;padding:4px 0}
+.fa .formal .formula{font:inherit;margin:4px 0}
+.katex{font-size:1.12em}
+.formula .katex-display{margin:.3em 0}
+.fa-fin{margin-top:40px!important}
+/* Gráficas y esquemas */
+figure svg text:not([fill]),.lab svg text:not([fill]){fill:var(--tinta)}
+figure svg text,.lab svg text{font:600 14px system-ui}
+svg .reja{stroke:var(--line);stroke-width:1}
+svg .eje{stroke:var(--borde);stroke-width:1.8}
+svg .arco{fill:none;stroke:var(--gris);stroke-width:1.8}
+figure svg .num,.lab svg .num{font:12px system-ui;fill:var(--gris)}
+figure svg .rot,.lab svg .rot{font:600 13px system-ui;fill:var(--gris)}
+.fa .leyenda{display:flex;flex-wrap:wrap;gap:4px 18px;justify-content:center;font-size:14px;margin:8px 0 0}
+.leyenda i{display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:7px;vertical-align:middle}
+/* Laboratorios */
+.lab{background:var(--papel);border:1px solid var(--line);border-radius:10px;padding:18px;margin:16px 0}
+.lab svg{display:block;width:100%;height:auto}
+.lab-controles{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 22px;margin-bottom:14px}
+.lab-controles label{text-transform:none;letter-spacing:0;font:14px system-ui;color:var(--gris)}
+.lab-controles output{float:right;font:600 14px system-ui;color:var(--tinta);margin:0}
+.lab-controles input{width:100%;accent-color:var(--green)}
+.lab .lab-datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:12px 0 0}
+.lab-datos div{background:var(--suave);border-radius:7px;padding:8px 12px;font:13px/1.4 system-ui}
+.lab-datos b{display:block;font-size:17px}
+#portada svg{display:block;width:100%}
+#portada input{width:100%;accent-color:#ffd08a}
+#portada label{font-size:13px}
+@media(prefers-reduced-motion:no-preference){.elegir button{transition:background .15s}}
