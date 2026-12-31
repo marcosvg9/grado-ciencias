@@ -306,17 +306,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q04. Estados de agregación y disoluciones
 
-- [ ] Q04.01 Sólidos, líquidos y gases
-- [ ] Q04.02 Leyes de los gases y mezclas
-- [ ] Q04.03 Gases reales
-- [ ] Q04.04 Líquidos: viscosidad, tensión superficial y presión de vapor
-- [ ] Q04.05 Sólidos cristalinos y amorfos
-- [ ] Q04.06 Diagramas de fases
-- [ ] Q04.07 Concentración de una disolución
-- [ ] Q04.08 Solubilidad
-- [ ] Q04.09 Propiedades coligativas
-- [ ] Q04.10 Mezclas líquidas, destilación y azeótropos
-- [ ] Q04.11 Coloides y tensioactivos
+- [x] Q04.01 Sólidos, líquidos y gases
+- [x] Q04.02 Leyes de los gases y mezclas
+- [x] Q04.03 Gases reales
+- [x] Q04.04 Líquidos: viscosidad, tensión superficial y presión de vapor
+- [x] Q04.05 Sólidos cristalinos y amorfos
+- [x] Q04.06 Diagramas de fases
+- [x] Q04.07 Concentración de una disolución
+- [x] Q04.08 Solubilidad
+- [x] Q04.09 Propiedades coligativas
+- [x] Q04.10 Mezclas líquidas, destilación y azeótropos
+- [x] Q04.11 Coloides y tensioactivos
 
 ### Q05. Estequiometría
 
