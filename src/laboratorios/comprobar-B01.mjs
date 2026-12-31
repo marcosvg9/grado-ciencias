@@ -13,6 +13,6 @@ export default (labs,assert)=>{
   const f=labs['fusion-adn'].modelo
   cerca(f.tm(50,.1,500),84.05,.01,'Tm');cerca(f.separado(80,80,500),.5,1e-9,'mitad');assert(f.separado(90,80,500)>.99)
   // Unión: el ejemplo de B01.09, la ley de acción de masas y el límite con poco receptor.
-  const u=labs.union.modelo,x=u.complejo(5,10,2)
+  const u=labs.ligando.modelo,x=u.complejo(5,10,2)
   cerca(x,3.783,.001,'complejo');cerca((5-x)*(10-x)/x,2,1e-9,'Kd');cerca(u.complejo(1e-6,3,2)/1e-6,u.simple(3,2),1e-4,'poco receptor')
 }

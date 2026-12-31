@@ -93,7 +93,7 @@ const union={
   complejo(P,L,K){const b=P+L+K;return (b-Math.sqrt(b*b-4*P*L))/2},
   simple:(L,K)=>L/(K+L)
 }
-laboratorio('union',{
+laboratorio('ligando',{
   titulo:'Cuánto ligando hay unido',
   texto:'Compara la ocupación real de un receptor con la fórmula sencilla, que supone que el ligando apenas se gasta.',
   fichas:['B01.09'],
