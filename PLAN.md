@@ -117,17 +117,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F07. Termodinámica
 
-- [ ] F07.01 Temperatura, equilibrio térmico y termómetros
-- [ ] F07.02 Dilatación y ecuación de estado del gas ideal
-- [ ] F07.03 Calor, calor específico y cambios de fase
-- [ ] F07.04 Conducción, convección y radiación
-- [ ] F07.05 Primer principio y energía interna
-- [ ] F07.06 Procesos de un gas ideal
-- [ ] F07.07 Segundo principio y máquinas térmicas
-- [ ] F07.08 Ciclo de Carnot y ciclos reales
-- [ ] F07.09 Entropía
-- [ ] F07.10 Potenciales termodinámicos y relaciones de Maxwell
-- [ ] F07.11 Gases reales, transiciones de fase y tercer principio
+- [x] F07.01 Temperatura, equilibrio térmico y termómetros
+- [x] F07.02 Dilatación y ecuación de estado del gas ideal
+- [x] F07.03 Calor, calor específico y cambios de fase
+- [x] F07.04 Conducción, convección y radiación
+- [x] F07.05 Primer principio y energía interna
+- [x] F07.06 Procesos de un gas ideal
+- [x] F07.07 Segundo principio y máquinas térmicas
+- [x] F07.08 Ciclo de Carnot y ciclos reales
+- [x] F07.09 Entropía
+- [x] F07.10 Potenciales termodinámicos y relaciones de Maxwell
+- [x] F07.11 Gases reales, transiciones de fase y tercer principio
 
 ### F08. Física estadística
 
