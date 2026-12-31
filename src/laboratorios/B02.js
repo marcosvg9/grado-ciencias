@@ -29,11 +29,11 @@ laboratorio('traductor',{
   titulo:'Traduce tu propio gen',
   texto:'Escribe la cadena codificante de un gen, o su ARN. Se busca el primer AUG y se traduce hasta la señal de fin. Después puedes cambiar, quitar o añadir una letra.',
   fichas:['B02.06','B02.03'],
-  probar:['Cambia la letra 12 por A. ¿Qué tipo de mutación es?','Quita una letra cerca del principio. ¿Cuántos aminoácidos cambian?','Busca un cambio en la tercera letra de un codón que no altere la proteína.'],
+  probar:['Cambia la letra 13 por A. ¿Qué tipo de mutación es?','Quita una letra cerca del principio. ¿Cuántos aminoácidos cambian?','Busca un cambio en la tercera letra de un codón que no altere la proteína.'],
   modelo:traductor,
   montar(host){
-    host.innerHTML=`<p><label>Secuencia, de 5′ a 3′<br><input type="text" data-k="s" value="GCATGGCTTACTGGAAATGCCGATTTGAGC" maxlength="300" spellcheck="false" autocomplete="off" style="width:100%;font-family:monospace"></label></p>
-<p><label>Mutación <select data-k="t"><option value="">ninguna</option><option value="c">cambiar</option><option value="q">quitar</option><option value="p">añadir detrás</option></select></label> <label>en la letra <input type="number" data-k="n" value="12" min="1" max="300" style="width:5em"></label> <label>nueva letra <select data-k="b"><option>A</option><option>C</option><option>G</option><option value="U">T/U</option></select></label></p><div class="lab-vista" aria-live="polite"></div>`
+    host.innerHTML=`<p><label>Secuencia, de 5′ a 3′<br><input type="text" data-k="s" value="GCATGGCTTACTGGAAATGCCGATTTTGAGC" maxlength="300" spellcheck="false" autocomplete="off" style="width:100%;font-family:monospace"></label></p>
+<p><label>Mutación <select data-k="t"><option value="">ninguna</option><option value="c">cambiar</option><option value="q">quitar</option><option value="p">añadir detrás</option></select></label> <label>en la letra <input type="number" data-k="n" value="13" min="1" max="300" style="width:5em"></label> <label>nueva letra <select data-k="b"><option>A</option><option>C</option><option>G</option><option value="U">T/U</option></select></label></p><div class="lab-vista" aria-live="polite"></div>`
     const de=k=>host.querySelector(`[data-k=${k}]`).value,vista=host.querySelector('.lab-vista')
     const fila=(nombre,x)=>`<p><strong>${nombre}</strong></p><p style="overflow-wrap:anywhere;font-family:monospace">${x.inicio<0?'No hay ningún AUG.':x.codones.map(([c,a])=>`${c}&nbsp;(${traductor.nombres[a]})`).join(' ')+(x.fin?'':' … sin señal de fin')}</p>`
     const pintar=()=>{

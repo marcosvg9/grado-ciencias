@@ -474,18 +474,18 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B03. Célula, metabolismo e histología
 
-- [ ] B03.01 Teoría celular y microscopía
-- [ ] B03.02 Célula procariota y célula eucariota
-- [ ] B03.03 Membrana y transporte
-- [ ] B03.04 Núcleo y cromatina
-- [ ] B03.05 Sistema de endomembranas y tráfico de vesículas
-- [ ] B03.06 Mitocondrias y respiración celular
-- [ ] B03.07 Cloroplastos y fotosíntesis
-- [ ] B03.08 Citoesqueleto y movimiento
-- [ ] B03.09 Señalización celular
-- [ ] B03.10 Ciclo celular, mitosis y muerte celular
-- [ ] B03.11 Tejidos animales
-- [ ] B03.12 Tejidos vegetales
+- [x] B03.01 Teoría celular y microscopía
+- [x] B03.02 Célula procariota y célula eucariota
+- [x] B03.03 Membrana y transporte
+- [x] B03.04 Núcleo y cromatina
+- [x] B03.05 Sistema de endomembranas y tráfico de vesículas
+- [x] B03.06 Mitocondrias y respiración celular
+- [x] B03.07 Cloroplastos y fotosíntesis
+- [x] B03.08 Citoesqueleto y movimiento
+- [x] B03.09 Señalización celular
+- [x] B03.10 Ciclo celular, mitosis y muerte celular
+- [x] B03.11 Tejidos animales
+- [x] B03.12 Tejidos vegetales
 
 ### B04. Genética y genómica
 
