@@ -347,29 +347,29 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q07. Equilibrio, ácidos y bases
 
-- [ ] Q07.01 Equilibrio químico y constante de equilibrio
-- [ ] Q07.02 Cociente de reacción y principio de Le Châtelier
-- [ ] Q07.03 Equilibrio y energía de Gibbs
-- [ ] Q07.04 Ácidos y bases: Arrhenius, Brønsted-Lowry y Lewis
-- [ ] Q07.05 Escala de pH y autoionización del agua
-- [ ] Q07.06 Ácidos y bases débiles
-- [ ] Q07.07 Hidrólisis de sales
-- [ ] Q07.08 Disoluciones reguladoras
-- [ ] Q07.09 Curvas de valoración e indicadores
-- [ ] Q07.10 Equilibrio de solubilidad y equilibrios simultáneos
+- [x] Q07.01 Equilibrio químico y constante de equilibrio
+- [x] Q07.02 Cociente de reacción y principio de Le Châtelier
+- [x] Q07.03 Equilibrio y energía de Gibbs
+- [x] Q07.04 Ácidos y bases: Arrhenius, Brønsted-Lowry y Lewis
+- [x] Q07.05 Escala de pH y autoionización del agua
+- [x] Q07.06 Ácidos y bases débiles
+- [x] Q07.07 Hidrólisis de sales
+- [x] Q07.08 Disoluciones reguladoras
+- [x] Q07.09 Curvas de valoración e indicadores
+- [x] Q07.10 Equilibrio de solubilidad y equilibrios simultáneos
 
 ### Q08. Redox y electroquímica
 
-- [ ] Q08.01 Oxidación, reducción y número de oxidación
-- [ ] Q08.02 Ajuste de ecuaciones redox
-- [ ] Q08.03 Pilas galvánicas
-- [ ] Q08.04 Potenciales estándar
-- [ ] Q08.05 Ecuación de Nernst
-- [ ] Q08.06 Electrólisis y leyes de Faraday
-- [ ] Q08.07 Baterías y pilas de combustible
-- [ ] Q08.08 Corrosión y protección
-- [ ] Q08.09 Diagramas de Latimer, Frost y Pourbaix
-- [ ] Q08.10 Cinética electroquímica y voltamperometría
+- [x] Q08.01 Oxidación, reducción y número de oxidación
+- [x] Q08.02 Ajuste de ecuaciones redox
+- [x] Q08.03 Pilas galvánicas
+- [x] Q08.04 Potenciales estándar
+- [x] Q08.05 Ecuación de Nernst
+- [x] Q08.06 Electrólisis y leyes de Faraday
+- [x] Q08.07 Baterías y pilas de combustible
+- [x] Q08.08 Corrosión y protección
+- [x] Q08.09 Diagramas de Latimer, Frost y Pourbaix
+- [x] Q08.10 Cinética electroquímica y voltamperometría
 
 ### Q09. Inorgánica y coordinación
 
@@ -542,16 +542,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B08. Botánica
 
-- [ ] B08.01 Origen y clasificación de las plantas
-- [ ] B08.02 Algas y briófitos
-- [ ] B08.03 Helechos y plantas afines
-- [ ] B08.04 Gimnospermas
-- [ ] B08.05 Angiospermas
-- [ ] B08.06 Raíz
-- [ ] B08.07 Tallo y crecimiento secundario
-- [ ] B08.08 Hoja
-- [ ] B08.09 Flor, fruto y semilla
-- [ ] B08.10 Flora y vegetación de la península ibérica
+- [x] B08.01 Origen y clasificación de las plantas
+- [x] B08.02 Algas y briófitos
+- [x] B08.03 Helechos y plantas afines
+- [x] B08.04 Gimnospermas
+- [x] B08.05 Angiospermas
+- [x] B08.06 Raíz
+- [x] B08.07 Tallo y crecimiento secundario
+- [x] B08.08 Hoja
+- [x] B08.09 Flor, fruto y semilla
+- [x] B08.10 Flora y vegetación de la península ibérica
 
 ### B09. Zoología
 
