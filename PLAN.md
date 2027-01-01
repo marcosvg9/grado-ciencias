@@ -91,16 +91,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F05. Mecánica analítica
 
-- [ ] F05.01 Ligaduras y coordenadas generalizadas
-- [ ] F05.02 Principio de D'Alembert
-- [ ] F05.03 Ecuaciones de Lagrange
-- [ ] F05.04 Principio de mínima acción
-- [ ] F05.05 Simetrías y teorema de Noether
-- [ ] F05.06 Fuerzas centrales y problema de dos cuerpos
-- [ ] F05.07 Pequeñas oscilaciones y modos normales
-- [ ] F05.08 Ecuaciones de Hamilton y espacio de fases
-- [ ] F05.09 Transformaciones canónicas y corchetes de Poisson
-- [ ] F05.10 Sistemas no lineales y caos
+- [x] F05.01 Ligaduras y coordenadas generalizadas
+- [x] F05.02 Principio de D'Alembert
+- [x] F05.03 Ecuaciones de Lagrange
+- [x] F05.04 Principio de mínima acción
+- [x] F05.05 Simetrías y teorema de Noether
+- [x] F05.06 Fuerzas centrales y problema de dos cuerpos
+- [x] F05.07 Pequeñas oscilaciones y modos normales
+- [x] F05.08 Ecuaciones de Hamilton y espacio de fases
+- [x] F05.09 Transformaciones canónicas y corchetes de Poisson
+- [x] F05.10 Sistemas no lineales y caos
 
 ### F06. Fluidos
 
