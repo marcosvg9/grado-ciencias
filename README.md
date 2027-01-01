@@ -5,7 +5,7 @@ Web de estudio en español, con tres secciones y nivel de carrera universitaria.
 ## Qué hay
 
 - Bloques terminados: F01, Magnitudes y medida, y F02, Cinemática, con diez fichas cada uno, F03, Dinámica y gravitación, con doce, y F04, Trabajo y energía, con diez. El resto del plan aparece en la web como pendiente.
-- Bloques de Química terminados: Q01, Estructura atómica; Q02, Tabla periódica; Q03, Enlace químico; Q04, Estados de agregación y disoluciones; Q05, Estequiometría; Q06, Química física; Q07, Equilibrio, ácidos y bases; Q08, Redox y electroquímica, y Q09, Inorgánica y coordinación.
+- Bloques de Química terminados: Q01, Estructura atómica; Q02, Tabla periódica; Q03, Enlace químico; Q04, Estados de agregación y disoluciones; Q05, Estequiometría; Q06, Química física; Q07, Equilibrio, ácidos y bases; Q08, Redox y electroquímica; Q09, Inorgánica y coordinación, y Q10, Orgánica y polímeros.
 - Tres niveles en cada ficha (base, intermedio y carrera). Se elige hasta cuál estudiar.
 - Ejemplo resuelto, ejercicios que se corrigen solos, con pista y solución, y test en cada ficha.
 - Laboratorios interactivos.
