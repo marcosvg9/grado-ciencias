@@ -373,18 +373,18 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q09. Inorgánica y coordinación
 
-- [ ] Q09.01 Hidrógeno y gases nobles
-- [ ] Q09.02 Metales alcalinos y alcalinotérreos
-- [ ] Q09.03 Boro, carbono y silicio
-- [ ] Q09.04 Nitrógeno, fósforo, oxígeno y azufre
-- [ ] Q09.05 Halógenos
-- [ ] Q09.06 Metales de transición
-- [ ] Q09.07 Compuestos de coordinación y nomenclatura
-- [ ] Q09.08 Isomería de los complejos
-- [ ] Q09.09 Campo cristalino y campo de ligandos
-- [ ] Q09.10 Color, magnetismo y espectros electrónicos
-- [ ] Q09.11 Organometálicos y catálisis homogénea
-- [ ] Q09.12 Química bioinorgánica
+- [x] Q09.01 Hidrógeno y gases nobles
+- [x] Q09.02 Metales alcalinos y alcalinotérreos
+- [x] Q09.03 Boro, carbono y silicio
+- [x] Q09.04 Nitrógeno, fósforo, oxígeno y azufre
+- [x] Q09.05 Halógenos
+- [x] Q09.06 Metales de transición
+- [x] Q09.07 Compuestos de coordinación y nomenclatura
+- [x] Q09.08 Isomería de los complejos
+- [x] Q09.09 Campo cristalino y campo de ligandos
+- [x] Q09.10 Color, magnetismo y espectros electrónicos
+- [x] Q09.11 Organometálicos y catálisis homogénea
+- [x] Q09.12 Química bioinorgánica
 
 ### Q10. Orgánica y polímeros
 
@@ -555,17 +555,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B09. Zoología
 
-- [ ] B09.01 Origen y planes corporales de los animales
-- [ ] B09.02 Poríferos y cnidarios
-- [ ] B09.03 Platelmintos, anélidos y moluscos
-- [ ] B09.04 Nematodos y artrópodos
-- [ ] B09.05 Equinodermos y origen de los cordados
-- [ ] B09.06 Peces
-- [ ] B09.07 Anfibios y reptiles
-- [ ] B09.08 Aves
-- [ ] B09.09 Mamíferos
-- [ ] B09.10 Comportamiento animal
-- [ ] B09.11 Fauna ibérica y conservación
+- [x] B09.01 Origen y planes corporales de los animales
+- [x] B09.02 Poríferos y cnidarios
+- [x] B09.03 Platelmintos, anélidos y moluscos
+- [x] B09.04 Nematodos y artrópodos
+- [x] B09.05 Equinodermos y origen de los cordados
+- [x] B09.06 Peces
+- [x] B09.07 Anfibios y reptiles
+- [x] B09.08 Aves
+- [x] B09.09 Mamíferos
+- [x] B09.10 Comportamiento animal
+- [x] B09.11 Fauna ibérica y conservación
 
 ### B10. Biología del desarrollo
 
