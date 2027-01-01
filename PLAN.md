@@ -185,16 +185,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F12. Relatividad
 
-- [ ] F12.01 Postulados y experimento de Michelson-Morley
-- [ ] F12.02 Simultaneidad, dilatación del tiempo y contracción de longitudes
-- [ ] F12.03 Transformaciones de Lorentz
-- [ ] F12.04 Diagramas de espacio-tiempo
-- [ ] F12.05 Velocidades y efecto Doppler relativista
-- [ ] F12.06 Momento y energía relativistas
-- [ ] F12.07 Cuadrivectores y electromagnetismo
-- [ ] F12.08 Principio de equivalencia
-- [ ] F12.09 Curvatura y ecuaciones de Einstein
-- [ ] F12.10 Pruebas y aplicaciones de la relatividad general
+- [x] F12.01 Postulados y experimento de Michelson-Morley
+- [x] F12.02 Simultaneidad, dilatación del tiempo y contracción de longitudes
+- [x] F12.03 Transformaciones de Lorentz
+- [x] F12.04 Diagramas de espacio-tiempo
+- [x] F12.05 Velocidades y efecto Doppler relativista
+- [x] F12.06 Momento y energía relativistas
+- [x] F12.07 Cuadrivectores y electromagnetismo
+- [x] F12.08 Principio de equivalencia
+- [x] F12.09 Curvatura y ecuaciones de Einstein
+- [x] F12.10 Pruebas y aplicaciones de la relatividad general
 
 ### F13. Física cuántica
 
@@ -388,18 +388,18 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q10. Orgánica y polímeros
 
-- [ ] Q10.01 El carbono, los grupos funcionales y la nomenclatura
-- [ ] Q10.02 Conformaciones de alcanos y cicloalcanos
-- [ ] Q10.03 Estereoquímica
-- [ ] Q10.04 Efectos electrónicos y mecanismos
-- [ ] Q10.05 Sustitución y eliminación
-- [ ] Q10.06 Alquenos y alquinos: adiciones
-- [ ] Q10.07 Aromaticidad y sustitución aromática
-- [ ] Q10.08 Alcoholes, éteres y epóxidos
-- [ ] Q10.09 Aldehídos y cetonas
-- [ ] Q10.10 Ácidos carboxílicos y derivados
-- [ ] Q10.11 Enolatos y formación de enlaces carbono-carbono
-- [ ] Q10.12 Polímeros
+- [x] Q10.01 El carbono, los grupos funcionales y la nomenclatura
+- [x] Q10.02 Conformaciones de alcanos y cicloalcanos
+- [x] Q10.03 Estereoquímica
+- [x] Q10.04 Efectos electrónicos y mecanismos
+- [x] Q10.05 Sustitución y eliminación
+- [x] Q10.06 Alquenos y alquinos: adiciones
+- [x] Q10.07 Aromaticidad y sustitución aromática
+- [x] Q10.08 Alcoholes, éteres y epóxidos
+- [x] Q10.09 Aldehídos y cetonas
+- [x] Q10.10 Ácidos carboxílicos y derivados
+- [x] Q10.11 Enolatos y formación de enlaces carbono-carbono
+- [x] Q10.12 Polímeros
 
 ### Q11. Analítica e instrumental
 
