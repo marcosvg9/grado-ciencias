@@ -267,83 +267,83 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q01. Estructura atómica
 
-- [ ] Q01.01 Del átomo de Dalton al núcleo de Rutherford
-- [ ] Q01.02 Número atómico, isótopos y masa atómica
-- [ ] Q01.03 Espectros y modelo de Bohr
-- [ ] Q01.04 Orbitales y números cuánticos
-- [ ] Q01.05 Configuración electrónica
-- [ ] Q01.06 Carga nuclear efectiva y apantallamiento
-- [ ] Q01.07 Espines, multiplicidad y términos espectroscópicos
-- [ ] Q01.08 Espectroscopia atómica y fotoelectrónica
-- [ ] Q01.09 Radioisótopos y sus usos en química
-- [ ] Q01.10 Origen y abundancia de los elementos
+- [x] Q01.01 Del átomo de Dalton al núcleo de Rutherford
+- [x] Q01.02 Número atómico, isótopos y masa atómica
+- [x] Q01.03 Espectros y modelo de Bohr
+- [x] Q01.04 Orbitales y números cuánticos
+- [x] Q01.05 Configuración electrónica
+- [x] Q01.06 Carga nuclear efectiva y apantallamiento
+- [x] Q01.07 Espines, multiplicidad y términos espectroscópicos
+- [x] Q01.08 Espectroscopia atómica y fotoelectrónica
+- [x] Q01.09 Radioisótopos y sus usos en química
+- [x] Q01.10 Origen y abundancia de los elementos
 
 ### Q02. Tabla periódica
 
-- [ ] Q02.01 Historia y organización de la tabla
-- [ ] Q02.02 Bloques, grupos y periodos
-- [ ] Q02.03 Radio atómico y radio iónico
-- [ ] Q02.04 Energía de ionización
-- [ ] Q02.05 Afinidad electrónica y electronegatividad
-- [ ] Q02.06 Metales, no metales y semimetales
-- [ ] Q02.07 Estados de oxidación y tendencias químicas
-- [ ] Q02.08 Formulación y nomenclatura inorgánica
-- [ ] Q02.09 Efectos relativistas y elementos superpesados
-- [ ] Q02.10 Escasez y ciclo de vida de los elementos
+- [x] Q02.01 Historia y organización de la tabla
+- [x] Q02.02 Bloques, grupos y periodos
+- [x] Q02.03 Radio atómico y radio iónico
+- [x] Q02.04 Energía de ionización
+- [x] Q02.05 Afinidad electrónica y electronegatividad
+- [x] Q02.06 Metales, no metales y semimetales
+- [x] Q02.07 Estados de oxidación y tendencias químicas
+- [x] Q02.08 Formulación y nomenclatura inorgánica
+- [x] Q02.09 Efectos relativistas y elementos superpesados
+- [x] Q02.10 Escasez y ciclo de vida de los elementos
 
 ### Q03. Enlace químico
 
-- [ ] Q03.01 Por qué se enlazan los átomos
-- [ ] Q03.02 Enlace iónico y energía de red
-- [ ] Q03.03 Enlace covalente y estructuras de Lewis
-- [ ] Q03.04 Geometría molecular y modelo RPECV
-- [ ] Q03.05 Polaridad y momento dipolar
-- [ ] Q03.06 Enlace de valencia e hibridación
-- [ ] Q03.07 Orbitales moleculares
-- [ ] Q03.08 Resonancia y deslocalización
-- [ ] Q03.09 Enlace metálico y teoría de bandas
-- [ ] Q03.10 Fuerzas intermoleculares y enlace de hidrógeno
+- [x] Q03.01 Por qué se enlazan los átomos
+- [x] Q03.02 Enlace iónico y energía de red
+- [x] Q03.03 Enlace covalente y estructuras de Lewis
+- [x] Q03.04 Geometría molecular y modelo RPECV
+- [x] Q03.05 Polaridad y momento dipolar
+- [x] Q03.06 Enlace de valencia e hibridación
+- [x] Q03.07 Orbitales moleculares
+- [x] Q03.08 Resonancia y deslocalización
+- [x] Q03.09 Enlace metálico y teoría de bandas
+- [x] Q03.10 Fuerzas intermoleculares y enlace de hidrógeno
 
 ### Q04. Estados de agregación y disoluciones
 
-- [ ] Q04.01 Sólidos, líquidos y gases
-- [ ] Q04.02 Leyes de los gases y mezclas
-- [ ] Q04.03 Gases reales
-- [ ] Q04.04 Líquidos: viscosidad, tensión superficial y presión de vapor
-- [ ] Q04.05 Sólidos cristalinos y amorfos
-- [ ] Q04.06 Diagramas de fases
-- [ ] Q04.07 Concentración de una disolución
-- [ ] Q04.08 Solubilidad
-- [ ] Q04.09 Propiedades coligativas
-- [ ] Q04.10 Mezclas líquidas, destilación y azeótropos
-- [ ] Q04.11 Coloides y tensioactivos
+- [x] Q04.01 Sólidos, líquidos y gases
+- [x] Q04.02 Leyes de los gases y mezclas
+- [x] Q04.03 Gases reales
+- [x] Q04.04 Líquidos: viscosidad, tensión superficial y presión de vapor
+- [x] Q04.05 Sólidos cristalinos y amorfos
+- [x] Q04.06 Diagramas de fases
+- [x] Q04.07 Concentración de una disolución
+- [x] Q04.08 Solubilidad
+- [x] Q04.09 Propiedades coligativas
+- [x] Q04.10 Mezclas líquidas, destilación y azeótropos
+- [x] Q04.11 Coloides y tensioactivos
 
 ### Q05. Estequiometría
 
-- [ ] Q05.01 Cantidad de sustancia y masa molar
-- [ ] Q05.02 Composición centesimal y fórmula empírica
-- [ ] Q05.03 Ecuaciones químicas y ajuste
-- [ ] Q05.04 Cálculos con masas, volúmenes y disoluciones
-- [ ] Q05.05 Reactivo limitante
-- [ ] Q05.06 Rendimiento y pureza
-- [ ] Q05.07 Reacciones de precipitación
-- [ ] Q05.08 Reacciones ácido-base y valoraciones
-- [ ] Q05.09 Reacciones consecutivas y mezclas
-- [ ] Q05.10 Economía atómica y química verde
+- [x] Q05.01 Cantidad de sustancia y masa molar
+- [x] Q05.02 Composición centesimal y fórmula empírica
+- [x] Q05.03 Ecuaciones químicas y ajuste
+- [x] Q05.04 Cálculos con masas, volúmenes y disoluciones
+- [x] Q05.05 Reactivo limitante
+- [x] Q05.06 Rendimiento y pureza
+- [x] Q05.07 Reacciones de precipitación
+- [x] Q05.08 Reacciones ácido-base y valoraciones
+- [x] Q05.09 Reacciones consecutivas y mezclas
+- [x] Q05.10 Economía atómica y química verde
 
 ### Q06. Química física
 
-- [ ] Q06.01 Calor de reacción, entalpía y ley de Hess
-- [ ] Q06.02 Entropía y energía de Gibbs
-- [ ] Q06.03 Potencial químico y actividad
-- [ ] Q06.04 Velocidad de reacción y orden
-- [ ] Q06.05 Dependencia con la temperatura y ecuación de Arrhenius
-- [ ] Q06.06 Mecanismos de reacción
-- [ ] Q06.07 Catálisis
-- [ ] Q06.08 Teoría del estado de transición
-- [ ] Q06.09 Superficies y adsorción
-- [ ] Q06.10 Fotoquímica
-- [ ] Q06.11 Química cuántica y métodos computacionales
+- [x] Q06.01 Calor de reacción, entalpía y ley de Hess
+- [x] Q06.02 Entropía y energía de Gibbs
+- [x] Q06.03 Potencial químico y actividad
+- [x] Q06.04 Velocidad de reacción y orden
+- [x] Q06.05 Dependencia con la temperatura y ecuación de Arrhenius
+- [x] Q06.06 Mecanismos de reacción
+- [x] Q06.07 Catálisis
+- [x] Q06.08 Teoría del estado de transición
+- [x] Q06.09 Superficies y adsorción
+- [x] Q06.10 Fotoquímica
+- [x] Q06.11 Química cuántica y métodos computacionales
 
 ### Q07. Equilibrio, ácidos y bases
 
@@ -447,71 +447,71 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B01. Biomoléculas
 
-- [ ] B01.01 El agua y las sales minerales
-- [ ] B01.02 Glúcidos
-- [ ] B01.03 Lípidos
-- [ ] B01.04 Aminoácidos y proteínas
-- [ ] B01.05 Niveles de estructura de las proteínas
-- [ ] B01.06 Enzimas y vitaminas
-- [ ] B01.07 Nucleótidos y ácidos nucleicos
-- [ ] B01.08 Estructura del ADN y del ARN
-- [ ] B01.09 Interacciones débiles y reconocimiento molecular
-- [ ] B01.10 Origen químico de la vida
+- [x] B01.01 El agua y las sales minerales
+- [x] B01.02 Glúcidos
+- [x] B01.03 Lípidos
+- [x] B01.04 Aminoácidos y proteínas
+- [x] B01.05 Niveles de estructura de las proteínas
+- [x] B01.06 Enzimas y vitaminas
+- [x] B01.07 Nucleótidos y ácidos nucleicos
+- [x] B01.08 Estructura del ADN y del ARN
+- [x] B01.09 Interacciones débiles y reconocimiento molecular
+- [x] B01.10 Origen químico de la vida
 
 ### B02. Biología molecular
 
-- [ ] B02.01 El flujo de la información genética
-- [ ] B02.02 Replicación del ADN
-- [ ] B02.03 Mutación y reparación del ADN
-- [ ] B02.04 Transcripción
-- [ ] B02.05 Maduración del ARN
-- [ ] B02.06 Código genético y traducción
-- [ ] B02.07 Plegamiento, modificación y degradación de proteínas
-- [ ] B02.08 Regulación génica en procariotas
-- [ ] B02.09 Regulación génica en eucariotas
-- [ ] B02.10 Epigenética y ARN no codificante
-- [ ] B02.11 Técnicas de biología molecular
+- [x] B02.01 El flujo de la información genética
+- [x] B02.02 Replicación del ADN
+- [x] B02.03 Mutación y reparación del ADN
+- [x] B02.04 Transcripción
+- [x] B02.05 Maduración del ARN
+- [x] B02.06 Código genético y traducción
+- [x] B02.07 Plegamiento, modificación y degradación de proteínas
+- [x] B02.08 Regulación génica en procariotas
+- [x] B02.09 Regulación génica en eucariotas
+- [x] B02.10 Epigenética y ARN no codificante
+- [x] B02.11 Técnicas de biología molecular
 
 ### B03. Célula, metabolismo e histología
 
-- [ ] B03.01 Teoría celular y microscopía
-- [ ] B03.02 Célula procariota y célula eucariota
-- [ ] B03.03 Membrana y transporte
-- [ ] B03.04 Núcleo y cromatina
-- [ ] B03.05 Sistema de endomembranas y tráfico de vesículas
-- [ ] B03.06 Mitocondrias y respiración celular
-- [ ] B03.07 Cloroplastos y fotosíntesis
-- [ ] B03.08 Citoesqueleto y movimiento
-- [ ] B03.09 Señalización celular
-- [ ] B03.10 Ciclo celular, mitosis y muerte celular
-- [ ] B03.11 Tejidos animales
-- [ ] B03.12 Tejidos vegetales
+- [x] B03.01 Teoría celular y microscopía
+- [x] B03.02 Célula procariota y célula eucariota
+- [x] B03.03 Membrana y transporte
+- [x] B03.04 Núcleo y cromatina
+- [x] B03.05 Sistema de endomembranas y tráfico de vesículas
+- [x] B03.06 Mitocondrias y respiración celular
+- [x] B03.07 Cloroplastos y fotosíntesis
+- [x] B03.08 Citoesqueleto y movimiento
+- [x] B03.09 Señalización celular
+- [x] B03.10 Ciclo celular, mitosis y muerte celular
+- [x] B03.11 Tejidos animales
+- [x] B03.12 Tejidos vegetales
 
 ### B04. Genética y genómica
 
-- [ ] B04.01 Meiosis y reproducción sexual
-- [ ] B04.02 Leyes de Mendel
-- [ ] B04.03 Extensiones del mendelismo
-- [ ] B04.04 Herencia ligada al sexo y árboles genealógicos
-- [ ] B04.05 Ligamiento y mapas genéticos
-- [ ] B04.06 Alteraciones cromosómicas
-- [ ] B04.07 Genética cuantitativa
-- [ ] B04.08 Genética de poblaciones
-- [ ] B04.09 Genomas y secuenciación
-- [ ] B04.10 Genómica funcional y estudios de asociación
+- [x] B04.01 Meiosis y reproducción sexual
+- [x] B04.02 Leyes de Mendel
+- [x] B04.03 Extensiones del mendelismo
+- [x] B04.04 Herencia ligada al sexo y árboles genealógicos
+- [x] B04.05 Ligamiento y mapas genéticos
+- [x] B04.06 Alteraciones cromosómicas
+- [x] B04.07 Genética cuantitativa
+- [x] B04.08 Genética de poblaciones
+- [x] B04.09 Genomas y secuenciación
+- [x] B04.10 Genómica funcional y estudios de asociación
 
 ### B05. Evolución
 
-- [ ] B05.01 Pruebas de la evolución
-- [ ] B05.02 Selección natural y eficacia biológica
-- [ ] B05.03 Deriva, mutación y flujo génico
-- [ ] B05.04 Adaptación y sus límites
-- [ ] B05.05 Selección sexual y de parentesco
-- [ ] B05.06 Especiación
-- [ ] B05.07 Filogenias
-- [ ] B05.08 Evolución molecular y reloj molecular
-- [ ] B05.09 Historia de la vida y extinciones
-- [ ] B05.10 Evolución humana
+- [x] B05.01 Pruebas de la evolución
+- [x] B05.02 Selección natural y eficacia biológica
+- [x] B05.03 Deriva, mutación y flujo génico
+- [x] B05.04 Adaptación y sus límites
+- [x] B05.05 Selección sexual y de parentesco
+- [x] B05.06 Especiación
+- [x] B05.07 Filogenias
+- [x] B05.08 Evolución molecular y reloj molecular
+- [x] B05.09 Historia de la vida y extinciones
+- [x] B05.10 Evolución humana
 
 ### B06. Microbiología
 
@@ -528,17 +528,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B07. Inmunología
 
-- [ ] B07.01 Barreras e inmunidad innata
-- [ ] B07.02 Inflamación y complemento
-- [ ] B07.03 Órganos y células del sistema inmunitario
-- [ ] B07.04 Anticuerpos
-- [ ] B07.05 Generación de la diversidad de receptores
-- [ ] B07.06 Complejo mayor de histocompatibilidad y presentación de antígenos
-- [ ] B07.07 Linfocitos T
-- [ ] B07.08 Linfocitos B y memoria inmunitaria
-- [ ] B07.09 Vacunas
-- [ ] B07.10 Alergia, autoinmunidad, inmunodeficiencia y trasplantes
-- [ ] B07.11 Inmunoterapia y técnicas inmunológicas
+- [x] B07.01 Barreras e inmunidad innata
+- [x] B07.02 Inflamación y complemento
+- [x] B07.03 Órganos y células del sistema inmunitario
+- [x] B07.04 Anticuerpos
+- [x] B07.05 Generación de la diversidad de receptores
+- [x] B07.06 Complejo mayor de histocompatibilidad y presentación de antígenos
+- [x] B07.07 Linfocitos T
+- [x] B07.08 Linfocitos B y memoria inmunitaria
+- [x] B07.09 Vacunas
+- [x] B07.10 Alergia, autoinmunidad, inmunodeficiencia y trasplantes
+- [x] B07.11 Inmunoterapia y técnicas inmunológicas
 
 ### B08. Botánica
 
