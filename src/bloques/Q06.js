@@ -96,7 +96,7 @@ pregunta:'¿Por qué se funde el hielo si para eso tiene que absorber calor?',
 clave:r`Porque lo que manda no es bajar de energía, sino que aumente la entropía **total**, la del sistema más la del entorno. La energía de **Gibbs** resume las dos cosas en un número: si a $T$ y $p$ constantes una reacción tiene $\Delta G<0$, puede avanzar por sí sola. Que lo haga deprisa es otra cuestión.`,
 objetivos:['Predecir el signo de la entropía de una reacción.','Calcular ΔG y la temperatura de cambio.','Distinguir espontáneo de rápido.','Relacionar ΔG con el trabajo útil y con el acoplamiento.'],
 requiere:['Q06.01','F07.09'],
-abre:['Q06.03','Q07.03','Q08.05','Q12.02'],
+abre:['Q06.03','Q07.03','Q08.05','Q12.07'],
 matematicas:[
 {t:'Una resta que cambia de signo',p:[
 r`$\Delta G=\Delta H-T\Delta S$ es una recta en $T$: ordenada $\Delta H$ y pendiente $-\Delta S$. Corta el cero en $T=\frac{\Delta H}{\Delta S}$. Solo hay corte con $T>0$ si los dos tienen el mismo signo.`]},
@@ -133,7 +133,7 @@ r`Así que $\Delta G=-T\Delta S_{total}$. No hay dos fuerzas distintas: el térm
 r`$-\Delta G$ es el máximo **trabajo útil**, distinto del de expansión, que puede dar un proceso a $T$ y $p$ constantes. Con H_{2} y O_{2}, $\Delta H=-286$ y $\Delta G=-237\ud{kJ/mol}$. Una pila de combustible ideal convertiría en electricidad $\frac{237}{286}=83\ud{\%}$ y cedería el resto como calor. No la limita el rendimiento de Carnot, porque no es una máquina térmica ([[Q08.07]]).`,
 r`Es un tope. Solo se alcanza yendo infinitamente despacio.`]},
 {t:'Empujar lo que no quiere ir',p:[
-r`Una reacción con $\Delta G>0$ avanza si se **acopla** a otra más favorable y comparten un intermedio. Reducir el óxido de cobre a cobre es desfavorable solo, pero con carbono sale. En la célula, unir glucosa y fosfato cuesta $+13,8\ud{kJ/mol}$; el ATP da $-30,5$ y el conjunto, $-16,7$ ([[Q12.02]]). Sin ese intermedio común no hay acoplamiento: dos reacciones que ocurren a la vez en el mismo vaso no se ayudan solo por estar cerca.`,
+r`Una reacción con $\Delta G>0$ avanza si se **acopla** a otra más favorable y comparten un intermedio. Reducir el óxido de cobre a cobre es desfavorable solo, pero con carbono sale. En la célula, unir glucosa y fosfato cuesta $+13,8\ud{kJ/mol}$; el ATP da $-30,5$ y el conjunto, $-16,7$ ([[Q12.07]]). Sin ese intermedio común no hay acoplamiento: dos reacciones que ocurren a la vez en el mismo vaso no se ayudan solo por estar cerca.`,
 r`Los metalúrgicos lo ven en los **diagramas de Ellingham**, que dibujan $\Delta G^\circ$ de formación de los óxidos frente a $T$. Casi todas las rectas suben, porque se consume O_{2} gas. La del CO baja, porque $2C+O_2\to2CO$ gana un mol de gas. Al cruzarse con la de un metal, el carbono ya puede quitarle el oxígeno. Con el hierro pasa hacia $700$ °C; con el aluminio, por encima de $2000$, y por eso se obtiene con electricidad ([[Q08.06]]).`]}]},
 formulas:[
 {n:'Energía de Gibbs',f:r`\Delta G=\Delta H-T\Delta S`,d:'Menor que cero: el proceso puede avanzar a T y p constantes.'},
@@ -218,7 +218,7 @@ r`Sirve hasta unos $0,01\ud{M}$. Un poco más allá funciona la versión ampliad
 {figura:grafica({x:[0,.5],y:[.3,1],ejeX:'√I (I en mol/L)',ejeY:'coeficiente γ±',titulo:'Coeficientes de actividad iónicos medios',series:[{f:s=>10**(-.509*s),nombre:'1:1, ley límite',raya:true},{f:s=>10**(-.509*s/(1+3.29*.4*s)),nombre:'1:1, ampliada'},{f:s=>10**(-2.036*s),nombre:'2:2, ley límite',raya:true},{f:s=>10**(-2.036*s/(1+3.29*.4*s)),nombre:'2:2, ampliada'}]}),pie:'Con d = 0,4 nm. Las cargas dobles se apartan mucho antes de lo ideal.'},
 r`En salmueras muy concentradas $\gamma$ vuelve a subir y puede pasar de $1$: buena parte del agua está ocupada rodeando iones y queda menos libre. Ahí se usan ecuaciones con parámetros medidos, como las de **Pitzer**.`]},
 {t:'El estado estándar es un acuerdo',p:[
-r`Para el soluto se elige $1\ud{mol/L}$ (o por kilo) comportándose **como si** estuviera infinitamente diluido. Es un estado imaginario, pero cómodo. En bioquímica se fija el pH en $7$, porque a $[H^+]=1\ud{M}$ ninguna enzima vive: es $\Delta G^{\circ\prime}$ ([[Q12.02]]). Cambiar el convenio cambia $\mu^\circ$ y $a$, pero no $\mu$. Un número de tabla sin su estado estándar no significa nada.`]}]},
+r`Para el soluto se elige $1\ud{mol/L}$ (o por kilo) comportándose **como si** estuviera infinitamente diluido. Es un estado imaginario, pero cómodo. En bioquímica se fija el pH en $7$, porque a $[H^+]=1\ud{M}$ ninguna enzima vive: es $\Delta G^{\circ\prime}$ ([[Q12.07]]). Cambiar el convenio cambia $\mu^\circ$ y $a$, pero no $\mu$. Un número de tabla sin su estado estándar no significa nada.`]}]},
 formulas:[
 {n:'Potencial químico',f:r`\mu=\mu^\circ+RT\ln a`,d:r`$a$: actividad, sin unidades. A $25$ °C, $RT=2,479\ud{kJ/mol}$.`},
 {n:'Fuerza iónica',f:r`I=\frac12\sum c_iz_i^2`,d:'En mol/L. Suma todos los iones, también los espectadores.'},
@@ -264,7 +264,7 @@ pregunta:'¿Cómo se mide lo deprisa que va una reacción, y por qué suele fren
 clave:r`Mirando cómo cambia una concentración con el tiempo. La velocidad suele depender de cuánto reactivo queda, y por eso la reacción empieza fuerte y se apaga. El **orden** dice de qué manera depende, y no se puede leer en la ecuación ajustada: hay que hacer el experimento.`,
 objetivos:['Definir la velocidad y la ley de velocidad.','Hallar el orden con velocidades iniciales.','Usar las leyes integradas y la vida media.','Reducir una ley complicada a una sencilla.'],
 requiere:['Q05.03'],
-abre:['Q06.05','Q06.06','Q12.03','Q13.06'],
+abre:['Q06.05','Q06.06','Q12.06','Q13.06'],
 matematicas:[
 {t:'Velocidad como pendiente',p:[
 r`Si en $10\ud{s}$ la concentración baja de $0,50$ a $0,40\ud{M}$, la velocidad media es $\frac{0,10}{10}=0,010\ud{M/s}$. En un instante, es la pendiente de la curva: $-\frac{\dd[A]}{\dd t}$. El menos la hace positiva.`]},
@@ -433,7 +433,7 @@ pregunta:'¿Qué pasa realmente entre los reactivos y los productos?',
 clave:r`Casi nunca ocurre todo de una vez. Que choquen tres o cuatro moléculas a la vez y bien colocadas es rarísimo. La reacción va por **pasos elementales** sencillos y pasa por **intermedios** que se forman y se gastan. El paso más lento marca el ritmo. Un mecanismo es una hipótesis: puede descartarse con datos, pero nunca demostrarse del todo.`,
 objetivos:['Distinguir paso elemental, intermedio y estado de transición.','Deducir la ley de velocidad con el paso lento.','Aplicar el preequilibrio y el estado estacionario.','Entender las reacciones en cadena.'],
 requiere:['Q06.04','Q06.05'],
-abre:['Q06.07','Q06.10','Q10.10','Q12.03','Q13.09'],
+abre:['Q06.07','Q06.10','Q10.05','Q12.06','Q13.09'],
 matematicas:[
 {t:'Despejar una concentración',p:[
 r`Si algo se forma a ritmo $k_1[A]$ y desaparece a ritmo $k_2[I]+k_3[I]$, y las dos cosas se igualan, $k_1[A]=(k_2+k_3)[I]$. Entonces $[I]=\frac{k_1[A]}{k_2+k_3}$. Es una regla de tres con letras.`]},
@@ -462,7 +462,7 @@ r`Cuando no hay un paso claramente más lento se supone que el intermedio es tan
 {f:r`[I]=\frac{k_1[A]}{k_{-1}+k_2[B]}\;\Rightarrow\;v=\frac{k_1k_2[A][B]}{k_{-1}+k_2[B]}`},
 {lista:[r`Si $k_{-1}\gg k_2[B]$: $v=\frac{k_1k_2}{k_{-1}}[A][B]$, el preequilibrio.`,r`Si $k_2[B]\gg k_{-1}$: $v=k_1[A]$, limita el primer paso.`]},
 {figura:grafica({x:[0,10],y:[0,1.05],ejeX:'[B] (en unidades de k₋₁/k₂)',ejeY:'v / k₁[A]',titulo:'De orden uno a orden cero en B',series:[{f:b=>b/(1+b)}],marcas:[{x:1,y:.5,texto:'mitad de camino'}]}),pie:'El orden en B cambia de uno a cero al aumentar su concentración.'},
-r`La sustitución S_{N}1 en química orgánica y las enzimas tienen exactamente esta forma ([[Q10.10]], [[Q12.03]]).`]},
+r`La sustitución S_{N}1 en química orgánica y las enzimas tienen exactamente esta forma ([[Q10.05]], [[Q12.06]]).`]},
 {t:'Lindemann: descomponerse a solas',p:[
 r`¿Cómo puede romperse sola una molécula si necesita energía y nadie se la da? Lindemann propuso en 1921 que la recibe en un choque: $A+M\rightleftharpoons A^*+M$ y $A^*\to P$. Resulta $k_{ap}=\frac{k_1k_2[M]}{k_{-1}[M]+k_2}$. A presión alta, orden uno. A presión baja faltan choques y pasa a orden dos. Se comprobó con el ciclopropano, y la versión moderna, la teoría **RRKM**, cuenta además en cuántas vibraciones se reparte la energía.`]},
 {t:'Reacciones en cadena',p:[
@@ -515,7 +515,7 @@ pregunta:'¿Cómo puede algo acelerar una reacción sin gastarse?',
 clave:r`Ofreciendo **otro camino** con una barrera más baja. El catalizador participa de verdad: forma enlaces con los reactivos y luego los suelta, así que al final vuelve a estar como al principio. Adelanta la llegada al equilibrio, pero no lo mueve. Nueve de cada diez productos químicos pasan por alguno.`,
 objetivos:['Explicar qué hace y qué no hace un catalizador.','Comparar catálisis homogénea, heterogénea y enzimática.','Calcular números y frecuencias de recambio.','Entender el principio de Sabatier y la desactivación.'],
 requiere:['Q06.05','Q06.06'],
-abre:['Q06.09','Q09.12','Q12.03','Q13.08'],
+abre:['Q06.09','Q09.12','Q12.05','Q13.08'],
 matematicas:[
 {t:'Cuentas por segundo',p:[
 r`Si $0,010\ud{mol}$ de catalizador fabrican $50\ud{mol}$ en $2$ horas, cada uno ha hecho $5000$ ciclos en $7200\ud{s}$: $0,69$ por segundo. Es como contar cuántos cafés hace cada camarero por minuto.`]}],
@@ -543,7 +543,7 @@ r`El **número de recambio** (TON) dice cuánto trabaja antes de morir. La **fre
 r`A veces el catalizador es un **producto**. El permanganato con ácido oxálico tarda en decolorarse al principio y después se acelera, porque el Mn^{2+} que se forma cataliza la reacción. Algo parecido pasa con un rumor o una epidemia: cuantos más lo tienen, más deprisa se extiende. La concentración dibuja una S: despacio, deprisa y otra vez despacio cuando se acaba el reactivo.`]}],
 carrera:[
 {t:'Catálisis ácida y básica',p:[
-r`Un H^{+} pegado al oxígeno de un carbonilo hace al carbono más positivo y más fácil de atacar ([[Q10.07]]). Hay dos variantes. En la **específica**, el protón se pone en un equilibrio previo y la velocidad solo depende del pH. En la **general**, el protón pasa en el propio paso lento, y cuenta cada ácido presente, también el del tampón: $k_{ap}=k_0+k_H[H^+]+\sum k_{HA}[HA]$. Se distinguen cambiando la concentración del tampón a pH fijo.`]},
+r`Un H^{+} pegado al oxígeno de un carbonilo hace al carbono más positivo y más fácil de atacar ([[Q10.09]]). Hay dos variantes. En la **específica**, el protón se pone en un equilibrio previo y la velocidad solo depende del pH. En la **general**, el protón pasa en el propio paso lento, y cuenta cada ácido presente, también el del tampón: $k_{ap}=k_0+k_H[H^+]+\sum k_{HA}[HA]$. Se distinguen cambiando la concentración del tampón a pH fijo.`]},
 {t:'El principio de Sabatier',p:[
 r`El reactivo tiene que unirse al catalizador, pero no demasiado. Si se une poco, no se activa. Si se une mucho, no se suelta y bloquea el centro. Lo mejor está en medio. Al dibujar la actividad frente a la energía de adsorción sale un **volcán**: en la síntesis de amoniaco, el rutenio y el hierro están cerca de la cima; el molibdeno agarra demasiado el nitrógeno y el cobalto, poco.`,
 {figura:grafica({x:[-3,3],y:[-6,1],ejeX:'fuerza de unión relativa (débil → fuerte)',ejeY:'actividad (escala log)',titulo:'Curva de volcán',series:[{puntos:[[-3,-5.4],[0,0],[3,-5.4]]}],marcas:[{x:0,y:0,texto:'óptimo'},{x:-1.6,y:-2.9,color:'var(--c2)'},{x:1.6,y:-2.9,color:'var(--c2)'}]}),pie:'Esquema cualitativo. A la izquierda el reactivo no se activa; a la derecha no se suelta. Las energías de adsorción se calculan hoy con ordenador (ver Q06.11).'},
@@ -597,7 +597,7 @@ pregunta:'¿Se puede calcular una velocidad sin mezclar nada en el laboratorio?'
 clave:r`Casi. La teoría del **estado de transición** mira la cima de la barrera, donde los enlaces viejos están a medio romper y los nuevos a medio formar. Supone que esa configuración está en equilibrio con los reactivos y cuenta cuántas cruzan por segundo. Resultado: la velocidad depende de una energía de **Gibbs** de activación, con su parte de entalpía y su parte de entropía.`,
 objetivos:['Describir el complejo activado y la coordenada de reacción.','Usar la ecuación de Eyring.','Interpretar la entropía de activación.','Predecir efectos isotópicos y de estructura.'],
 requiere:['Q06.02','Q06.05','Q06.06'],
-abre:['Q06.11','Q10.10','Q12.03'],
+abre:['Q06.11','Q10.05','Q12.05'],
 matematicas:[
 {t:'Punto de silla',p:[
 r`En una silla de montar, a lo largo del caballo se está en el punto más **bajo**, y a lo ancho, en el más **alto**. Un puerto de montaña es igual: es lo más alto del camino y lo más bajo de la cresta. Matemáticamente, las primeras derivadas son cero y las segundas tienen un signo distinto en una sola dirección.`]},
@@ -682,7 +682,7 @@ pregunta:'¿Cómo limpia el agua un filtro de carbón activo?',
 clave:r`Atrapando moléculas en su **superficie**. Un gramo de carbón activo tiene por dentro unos mil metros cuadrados, como cuatro pistas de tenis. Eso es **adsorción**, con d: quedarse pegado por fuera. La cantidad que se pega depende de la presión o de la concentración, y llega un momento en que ya no quedan sitios libres.`,
 objetivos:['Diferenciar adsorción física y química.','Usar las isotermas de Langmuir y Freundlich.','Medir una superficie con BET.','Escribir la velocidad de una reacción en superficie.'],
 requiere:['Q06.07','Q03.10'],
-abre:['Q11.03','Q13.04','Q13.07'],
+abre:['Q11.08','Q13.04','Q13.07'],
 matematicas:[
 {t:'Una curva que se satura',p:[
 r`$y=\frac{x}{1+x}$ empieza como $y\approx x$ y acaba acercándose a $1$. En $x=1$ vale la mitad. Con $x=9$, el $90\ud{\%}$; para el $99$ hace falta $x=99$. El último tramo es el más caro.`]},
@@ -762,7 +762,7 @@ pregunta:'¿Por qué unas reacciones necesitan luz y no les basta con calor?',
 clave:r`Un fotón visible lleva tanta energía como el calor de un horno a decenas de miles de grados, pero se la da a **una sola** molécula y a un solo electrón. La molécula excitada es otra: tiene otra forma, otra acidez y otra reactividad. A partir de ahí hay una carrera entre emitir luz, calentarse o reaccionar, y gana el camino más rápido.`,
 objetivos:['Calcular la energía de un mol de fotones.','Leer un diagrama de Jablonski.','Definir y combinar rendimientos cuánticos.','Aplicar Stern-Volmer y conocer usos reales.'],
 requiere:['Q01.04','Q03.07','Q06.06'],
-abre:['Q11.04','Q12.08','Q13.09'],
+abre:['Q11.04','B03.07','Q13.09'],
 matematicas:[
 {t:'Reparto entre caminos que compiten',p:[
 r`Si un estado puede irse por tres caminos con constantes $k_1$, $k_2$ y $k_3$, la parte que va por el primero es $\frac{k_1}{k_1+k_2+k_3}$. Y vive de media $\frac{1}{k_1+k_2+k_3}$. Como tres grifos vaciando un depósito.`]}],
@@ -775,7 +775,7 @@ r`A $25$ °C, la energía térmica media es de $2,5\ud{kJ/mol}$. Para que la luz
 r`También explica las botellas oscuras. El vidrio marrón de la cerveza o de algunos medicamentos detiene la luz azul y ultravioleta. En una botella transparente al sol, esa luz rompe compuestos del lúpulo y en minutos aparece un olor a mofeta. No es el calor: pasa igual en la nevera de un bar con un fluorescente dentro.`]},
 {t:'Ejemplos cercanos',p:[
 r`Hay reacciones con luz por todas partes, y casi todas empiezan igual: un electrón sube, un enlace se debilita y la molécula aprovecha ese instante para cambiar.`,
-{lista:['La **vista** empieza cuando un fotón endereza un doble enlace del retinal, en una billonésima parte de segundo.','La **fotosíntesis** usa luz para sacar electrones del agua ([[Q12.08]]).','La piel fabrica **vitamina D** rompiendo un anillo con UV-B.','Las **cremas solares** absorben el ultravioleta y lo convierten en calor sin romperse.','La ropa **pierde color** al sol: los tintes reaccionan con oxígeno excitado, y por eso conviene tenderla del revés.']}]}],
+{lista:['La **vista** empieza cuando un fotón endereza un doble enlace del retinal, en una billonésima parte de segundo.','La **fotosíntesis** usa luz para sacar electrones del agua ([[B03.07]]).','La piel fabrica **vitamina D** rompiendo un anillo con UV-B.','Las **cremas solares** absorben el ultravioleta y lo convierten en calor sin romperse.','La ropa **pierde color** al sol: los tintes reaccionan con oxígeno excitado, y por eso conviene tenderla del revés.']}]}],
 intermedio:[
 {t:'El diagrama de Jablonski',p:[
 r`Lo normal es que los electrones de una molécula vayan emparejados: es un estado **singlete**, S_{0}. Al absorber luz pasa a S_{1}, también con espines opuestos. Si un espín se da la vuelta, el estado es **triplete**, T_{1}.`,
@@ -849,7 +849,7 @@ pregunta:'¿Cómo se diseña una molécula en un ordenador antes de fabricarla?'
 clave:r`Resolviendo de forma aproximada la ecuación de Schrödinger para sus electrones. No hay solución exacta con más de uno, así que todo consiste en elegir una aproximación que se pueda pagar. De la energía salen la forma, las vibraciones, los colores y las barreras. El resultado siempre tiene un error, y saber **cuánto** es parte del trabajo.`,
 objetivos:['Explicar las aproximaciones básicas.','Comparar campos de fuerza, Hartree-Fock, DFT y métodos correlacionados.','Elegir base y método según el problema.','Reconocer resultados poco fiables.'],
 requiere:['Q01.05','Q03.07','Q06.08'],
-abre:['Q12.11','Q13.01'],
+abre:['Q12.03','Q13.01'],
 matematicas:[
 {t:'El principio variacional',p:[
 r`Se prueba una función con números ajustables y se calcula su energía. Siempre sale **igual o mayor** que la verdadera. Así que basta con mover los números para bajarla todo lo posible. Es como buscar el fondo de un valle a ciegas: si se baja, se mejora.`]},
@@ -885,7 +885,7 @@ r`**CCSD(T)** con una base grande es la referencia. Sus versiones **locales**, c
 {t:'Dónde hay que desconfiar',p:[
 {lista:['**Dispersión**: los funcionales sencillos no ven las fuerzas de London. Se añade una corrección (D3 o D4). Sin ella, el grafito se desharía.','**Electrón consigo mismo**: la DFT tiende a repartir demasiado la carga y a rebajar las barreras.','**Varios determinantes**: en enlaces a medio romper, dirradicales y muchos metales de transición, una sola configuración no basta. Se usa CASSCF.','**Disolvente**: el cálculo es en el vacío si no se dice otra cosa. Un ion en agua cambia en cientos de kJ/mol.','**Conformaciones**: una molécula flexible tiene muchas formas. Calcular solo una puede dar cualquier cosa.']}]},
 {t:'Combinar y aprender',p:[
-r`Los métodos **QM/MM** tratan con electrones solo el centro activo de una enzima y con muelles el resto. Les dieron el Nobel a Karplus, Levitt y Warshel en 2013. Los **potenciales aprendidos** por redes neuronales, entrenados con miles de cálculos DFT, dan casi su precisión a una fracción del coste, mientras no se salgan de lo que han visto. Los programas de estructura de proteínas ([[Q12.11]]) siguen otro camino: aprenden de estructuras medidas.`,
+r`Los métodos **QM/MM** tratan con electrones solo el centro activo de una enzima y con muelles el resto. Les dieron el Nobel a Karplus, Levitt y Warshel en 2013. Los **potenciales aprendidos** por redes neuronales, entrenados con miles de cálculos DFT, dan casi su precisión a una fracción del coste, mientras no se salgan de lo que han visto. Los programas de estructura de proteínas ([[Q12.03]]) siguen otro camino: aprenden de estructuras medidas.`,
 r`Una regla sana es publicar siempre método, funcional, base, modelo de disolvente y coordenadas. Sin eso nadie puede repetir el cálculo.`]}]},
 formulas:[
 {n:'Principio variacional',f:r`\frac{\langle\psi|\hat H|\psi\rangle}{\langle\psi|\psi\rangle}\ge E_0`,d:'Cualquier función de prueba da una energía por encima de la real.'},
