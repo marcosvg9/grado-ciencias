@@ -542,16 +542,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B08. Botánica
 
-- [ ] B08.01 Origen y clasificación de las plantas
-- [ ] B08.02 Algas y briófitos
-- [ ] B08.03 Helechos y plantas afines
-- [ ] B08.04 Gimnospermas
-- [ ] B08.05 Angiospermas
-- [ ] B08.06 Raíz
-- [ ] B08.07 Tallo y crecimiento secundario
-- [ ] B08.08 Hoja
-- [ ] B08.09 Flor, fruto y semilla
-- [ ] B08.10 Flora y vegetación de la península ibérica
+- [x] B08.01 Origen y clasificación de las plantas
+- [x] B08.02 Algas y briófitos
+- [x] B08.03 Helechos y plantas afines
+- [x] B08.04 Gimnospermas
+- [x] B08.05 Angiospermas
+- [x] B08.06 Raíz
+- [x] B08.07 Tallo y crecimiento secundario
+- [x] B08.08 Hoja
+- [x] B08.09 Flor, fruto y semilla
+- [x] B08.10 Flora y vegetación de la península ibérica
 
 ### B09. Zoología
 
