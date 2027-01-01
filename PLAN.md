@@ -185,16 +185,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F12. Relatividad
 
-- [ ] F12.01 Postulados y experimento de Michelson-Morley
-- [ ] F12.02 Simultaneidad, dilatación del tiempo y contracción de longitudes
-- [ ] F12.03 Transformaciones de Lorentz
-- [ ] F12.04 Diagramas de espacio-tiempo
-- [ ] F12.05 Velocidades y efecto Doppler relativista
-- [ ] F12.06 Momento y energía relativistas
-- [ ] F12.07 Cuadrivectores y electromagnetismo
-- [ ] F12.08 Principio de equivalencia
-- [ ] F12.09 Curvatura y ecuaciones de Einstein
-- [ ] F12.10 Pruebas y aplicaciones de la relatividad general
+- [x] F12.01 Postulados y experimento de Michelson-Morley
+- [x] F12.02 Simultaneidad, dilatación del tiempo y contracción de longitudes
+- [x] F12.03 Transformaciones de Lorentz
+- [x] F12.04 Diagramas de espacio-tiempo
+- [x] F12.05 Velocidades y efecto Doppler relativista
+- [x] F12.06 Momento y energía relativistas
+- [x] F12.07 Cuadrivectores y electromagnetismo
+- [x] F12.08 Principio de equivalencia
+- [x] F12.09 Curvatura y ecuaciones de Einstein
+- [x] F12.10 Pruebas y aplicaciones de la relatividad general
 
 ### F13. Física cuántica
 
