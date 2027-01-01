@@ -131,16 +131,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F08. Física estadística
 
-- [ ] F08.01 Teoría cinética de los gases
-- [ ] F08.02 Distribución de velocidades de Maxwell-Boltzmann
-- [ ] F08.03 Microestados, macroestados y entropía
-- [ ] F08.04 Colectividad microcanónica
-- [ ] F08.05 Colectividad canónica y función de partición
-- [ ] F08.06 Equipartición y capacidades caloríficas
-- [ ] F08.07 Colectividad gran canónica
-- [ ] F08.08 Estadísticas de Fermi-Dirac y Bose-Einstein
-- [ ] F08.09 Radiación del cuerpo negro y gas de fotones
-- [ ] F08.10 Fluctuaciones, movimiento browniano y transiciones de fase
+- [x] F08.01 Teoría cinética de los gases
+- [x] F08.02 Distribución de velocidades de Maxwell-Boltzmann
+- [x] F08.03 Microestados, macroestados y entropía
+- [x] F08.04 Colectividad microcanónica
+- [x] F08.05 Colectividad canónica y función de partición
+- [x] F08.06 Equipartición y capacidades caloríficas
+- [x] F08.07 Colectividad gran canónica
+- [x] F08.08 Estadísticas de Fermi-Dirac y Bose-Einstein
+- [x] F08.09 Radiación del cuerpo negro y gas de fotones
+- [x] F08.10 Fluctuaciones, movimiento browniano y transiciones de fase
 
 ### F09. Ondas y acústica
 
@@ -360,31 +360,31 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q08. Redox y electroquímica
 
-- [ ] Q08.01 Oxidación, reducción y número de oxidación
-- [ ] Q08.02 Ajuste de ecuaciones redox
-- [ ] Q08.03 Pilas galvánicas
-- [ ] Q08.04 Potenciales estándar
-- [ ] Q08.05 Ecuación de Nernst
-- [ ] Q08.06 Electrólisis y leyes de Faraday
-- [ ] Q08.07 Baterías y pilas de combustible
-- [ ] Q08.08 Corrosión y protección
-- [ ] Q08.09 Diagramas de Latimer, Frost y Pourbaix
-- [ ] Q08.10 Cinética electroquímica y voltamperometría
+- [x] Q08.01 Oxidación, reducción y número de oxidación
+- [x] Q08.02 Ajuste de ecuaciones redox
+- [x] Q08.03 Pilas galvánicas
+- [x] Q08.04 Potenciales estándar
+- [x] Q08.05 Ecuación de Nernst
+- [x] Q08.06 Electrólisis y leyes de Faraday
+- [x] Q08.07 Baterías y pilas de combustible
+- [x] Q08.08 Corrosión y protección
+- [x] Q08.09 Diagramas de Latimer, Frost y Pourbaix
+- [x] Q08.10 Cinética electroquímica y voltamperometría
 
 ### Q09. Inorgánica y coordinación
 
-- [ ] Q09.01 Hidrógeno y gases nobles
-- [ ] Q09.02 Metales alcalinos y alcalinotérreos
-- [ ] Q09.03 Boro, carbono y silicio
-- [ ] Q09.04 Nitrógeno, fósforo, oxígeno y azufre
-- [ ] Q09.05 Halógenos
-- [ ] Q09.06 Metales de transición
-- [ ] Q09.07 Compuestos de coordinación y nomenclatura
-- [ ] Q09.08 Isomería de los complejos
-- [ ] Q09.09 Campo cristalino y campo de ligandos
-- [ ] Q09.10 Color, magnetismo y espectros electrónicos
-- [ ] Q09.11 Organometálicos y catálisis homogénea
-- [ ] Q09.12 Química bioinorgánica
+- [x] Q09.01 Hidrógeno y gases nobles
+- [x] Q09.02 Metales alcalinos y alcalinotérreos
+- [x] Q09.03 Boro, carbono y silicio
+- [x] Q09.04 Nitrógeno, fósforo, oxígeno y azufre
+- [x] Q09.05 Halógenos
+- [x] Q09.06 Metales de transición
+- [x] Q09.07 Compuestos de coordinación y nomenclatura
+- [x] Q09.08 Isomería de los complejos
+- [x] Q09.09 Campo cristalino y campo de ligandos
+- [x] Q09.10 Color, magnetismo y espectros electrónicos
+- [x] Q09.11 Organometálicos y catálisis homogénea
+- [x] Q09.12 Química bioinorgánica
 
 ### Q10. Orgánica y polímeros
 

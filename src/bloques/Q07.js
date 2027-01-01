@@ -180,7 +180,7 @@ pregunta:'¿Se puede saber dónde se parará una reacción mirando solo una tabl
 clave:r`Sí. La energía de Gibbs estándar y la constante de equilibrio dicen lo mismo en dos idiomas: $\Delta G^\circ=-RT\ln K$. Con tablas de entalpías y entropías se calcula $K$ sin hacer la reacción, y midiendo $K$ a varias temperaturas se obtienen la entalpía y la entropía sin calorímetro.`,
 objetivos:['Pasar de ΔG° a K y al revés.','Distinguir ΔG de ΔG°.','Usar la ecuación de Van ’t Hoff.','Aplicarlo a disociaciones y acoplamientos.'],
 requiere:['Q06.02','Q06.03','Q07.02'],
-abre:['Q08.05','Q12.02'],
+abre:['Q08.05','Q12.07'],
 matematicas:[
 {t:'De logaritmo a exponencial',p:[
 r`Si $\ln K=y$, entonces $K=e^y$. Con $y=5,0$, $K=148$. Con $y=-5,0$, $K=0,0067$. Cambiar el signo del exponente invierte el número.`]},
@@ -201,7 +201,7 @@ intermedio:[
 {t:'Con circulito y sin él',p:[
 r`$\Delta G^\circ$ es un número fijo de tabla: todo a $1\ud{bar}$ o $1\ud{M}$. $\Delta G$ es lo que pasa en **este** vaso ahora mismo:`,
 {f:r`\Delta G=\Delta G^\circ+RT\ln Q`},
-r`En el equilibrio $\Delta G=0$ y $Q=K$; de ahí sale la fórmula anterior. Una reacción con $\Delta G^\circ=+10$ puede avanzar si hay muy pocos productos. En el músculo, romper ATP da $-30,5\ud{kJ/mol}$ en condiciones estándar y unos $-50$ con las concentraciones reales, porque la célula mantiene el producto muy bajo ([[Q12.02]]). Una pila hace lo mismo a la vista de todos: su voltaje es $\Delta G$ entre la carga, baja según se gasta y llega a cero cuando $Q=K$. Una pila agotada es una reacción que ha alcanzado el equilibrio ([[Q08.05]]).`]},
+r`En el equilibrio $\Delta G=0$ y $Q=K$; de ahí sale la fórmula anterior. Una reacción con $\Delta G^\circ=+10$ puede avanzar si hay muy pocos productos. En el músculo, romper ATP da $-30,5\ud{kJ/mol}$ en condiciones estándar y unos $-50$ con las concentraciones reales, porque la célula mantiene el producto muy bajo ([[Q12.07]]). Una pila hace lo mismo a la vista de todos: su voltaje es $\Delta G$ entre la carga, baja según se gasta y llega a cero cuando $Q=K$. Una pila agotada es una reacción que ha alcanzado el equilibrio ([[Q08.05]]).`]},
 {t:'Cambiar la temperatura',p:[
 r`Se junta $\Delta G^\circ=\Delta H^\circ-T\Delta S^\circ$ con lo anterior: $\ln K=-\frac{\Delta H^\circ}{RT}+\frac{\Delta S^\circ}{R}$. Entre dos temperaturas:`,
 {f:r`\ln\frac{K_2}{K_1}=\frac{\Delta H^\circ}{R}\left(\frac1{T_1}-\frac1{T_2}\right)`},
@@ -215,7 +215,7 @@ r`El mínimo existe siempre, porque el término de mezcla tiene pendiente infini
 {t:'Van ’t Hoff con curvatura',p:[
 r`La forma exacta es $\frac{\dd\ln K}{\dd T}=\frac{\Delta H^\circ}{RT^2}$. Si $\Delta C_p$ es constante y no nulo:`,
 {f:r`\ln\frac{K_2}{K_1}=\frac{\Delta H_1^\circ}{R}\Big(\frac1{T_1}-\frac1{T_2}\Big)+\frac{\Delta C_p}{R}\Big(\ln\frac{T_2}{T_1}+\frac{T_1}{T_2}-1\Big)`},
-r`En las proteínas $\Delta C_p$ de desplegado es muy grande, porque quedan al aire partes que repelen el agua. La curva de estabilidad es una parábola y muchas proteínas se deshacen también por **frío** ([[Q12.11]]). Hay además una trampa estadística: al sacar $\Delta H$ y $\Delta S$ de los mismos puntos, sus errores van ligados y aparece una falsa «compensación» entre ellos.`]},
+r`En las proteínas $\Delta C_p$ de desplegado es muy grande, porque quedan al aire partes que repelen el agua. La curva de estabilidad es una parábola y muchas proteínas se deshacen también por **frío** ([[Q12.03]]). Hay además una trampa estadística: al sacar $\Delta H$ y $\Delta S$ de los mismos puntos, sus errores van ligados y aparece una falsa «compensación» entre ellos.`]},
 {t:'Medirlo directamente',p:[
 r`En la **calorimetría de valoración isotérmica** (ITC) se inyecta una molécula sobre otra y se mide el calor de cada gota. El calor por mol da $\Delta H$; la forma de la curva, $K$; y restando sale $\Delta S$. En un solo experimento se sabe si un fármaco se une por enlaces fuertes o porque libera agua.`]},
 {t:'Presión de descomposición',p:[
@@ -266,7 +266,7 @@ pregunta:'¿Qué tienen en común el limón, el jabón y un trifluoruro de boro?
 clave:r`Los tres son ácidos o bases, pero hacen falta definiciones cada vez más amplias. Para **Arrhenius**, un ácido suelta H^{+} en agua. Para **Brønsted y Lowry**, da un protón a otro, con agua o sin ella. Para **Lewis**, acepta un par de electrones. Cada una incluye a la anterior y se usa la más sencilla que sirva.`,
 objetivos:['Reconocer ácidos y bases con las tres definiciones.','Identificar pares conjugados.','Ordenar la fuerza de los ácidos por su estructura.','Usar la idea de duro y blando.'],
 requiere:['Q03.03','Q05.08'],
-abre:['Q07.05','Q07.06','Q09.07','Q10.10'],
+abre:['Q07.05','Q07.06','Q09.07','Q10.04'],
 matematicas:[
 {t:'Restar logaritmos',p:[
 r`$K_a$ va de $10^{10}$ a $10^{-50}$. Se maneja mejor $pK_a=-\log_{10}K_a$. Si $K_a=10^{-5}$, $pK_a=5$. Una unidad menos significa un ácido **diez veces** más fuerte. La constante de una reacción entre dos es $10^{\Delta pK_a}$.`]}],
@@ -283,7 +283,7 @@ r`Cuanto más fuerte es un ácido, más débil es su base conjugada: si suelta e
 intermedio:[
 {t:'Lewis: electrones',p:[
 r`Gilbert Lewis miró los electrones. Un **ácido** acepta un par y una **base** lo cede. El protón es solo un caso: recibe el par del agua. Pero también el BF_{3}, con un hueco en el boro, que acepta el par del NH_{3}: F_{3}B←NH_{3}. O el Fe^{3+}, que se rodea de seis aguas ([[Q09.07]]).`,
-r`Muchas reacciones orgánicas son esto mismo: un **nucleófilo** (base de Lewis) ataca a un **electrófilo** (ácido de Lewis). El AlCl_{3} se usa como catalizador porque tira de electrones ([[Q10.10]]).`]},
+r`Muchas reacciones orgánicas son esto mismo: un **nucleófilo** (base de Lewis) ataca a un **electrófilo** (ácido de Lewis). El AlCl_{3} se usa como catalizador porque tira de electrones ([[Q10.07]]).`]},
 {t:'Quién gana el protón',p:[
 r`La reacción ácido-base va hacia el ácido y la base **más débiles**. Con los $pK_a$ se sabe cuánto: para ácido 1 + base 2, $K=10^{pK_{a}(2)-pK_{a}(1)}$. Acético ($4,76$) con amoniaco (NH_{4}^{+}: $9,25$): $K=10^{4,49}=31\,000$. Va casi entera.`]},
 {t:'Por qué uno es más fuerte',p:[
@@ -478,7 +478,7 @@ r`Siempre se puede plantear lo mismo: constantes, **balance de masa** ($c=[HA]+[
 r`Con ella se ve cuándo cae cada aproximación. Si el ácido es muy débil y está muy diluido ($K_ac<10^{-12}$), hay que contar el agua: $h=\sqrt{K_ac+K_w}$. Un ordenador la resuelve por bisección en milisegundos: el balance de cargas es una función que crece con $h$ y solo tiene un cero.`]},
 {t:'Medir una constante',p:[
 {lista:['**Valorando**: en la mitad del camino, pH = pK_{a} ([[Q07.09]]).','**Conductividad**: solo conducen los iones; el cociente con la conductividad a dilución infinita da α.','**Espectro**: si HA y A^{−} tienen distinto color, se mide la proporción a varios pH.']},
-r`En las proteínas, el $pK_a$ de un grupo depende de su vecindario. Una lisina normal tiene $10,5$; metida en un hueco sin agua junto a otra carga positiva puede bajar a $6$, y con eso una enzima consigue una base justo donde la necesita ([[Q12.03]]).`]}]},
+r`En las proteínas, el $pK_a$ de un grupo depende de su vecindario. Una lisina normal tiene $10,5$; metida en un hueco sin agua junto a otra carga positiva puede bajar a $6$, y con eso una enzima consigue una base justo donde la necesita ([[Q12.05]]).`]}]},
 formulas:[
 {n:'Ácido débil',f:r`[H^+]\approx\sqrt{K_ac}`,d:r`Si $\frac{c}{K_a}>400$ y no está muy diluido.`},
 {n:'Exacta sin contar el agua',f:r`x=\frac{-K_a+\sqrt{K_a^2+4K_ac}}{2}`,d:'Vale casi siempre.'},
@@ -547,7 +547,7 @@ r`$pOH=5,13$ y $pH=8,87$. Solo reacciona uno de cada $13\,000$ iones. Cuanto má
 {t:'Sales que pueden hacer las dos cosas',p:[
 r`El HCO_{3}^{−} puede **dar** un protón o **recibirlo**. Se comparan sus dos tendencias: como ácido, $pK_{a2}=10,33$; como base, $pK_b=14-6,35=7,65$. Gana la base, porque su constante es mayor. El pH apenas depende de la concentración:`,
 {f:r`pH\approx\frac{pK_{a1}+pK_{a2}}{2}=\frac{6,35+10,33}{2}=8,34`},
-r`Para el NaH_{2}PO_{4}: $\frac{2,15+7,20}{2}=4,68$, ácida. Para el Na_{2}HPO_{4}: $\frac{7,20+12,35}{2}=9,78$, básica. La misma fórmula da el pH al que un aminoácido no tiene carga neta ([[Q12.01]]).`]}],
+r`Para el NaH_{2}PO_{4}: $\frac{2,15+7,20}{2}=4,68$, ácida. Para el Na_{2}HPO_{4}: $\frac{7,20+12,35}{2}=9,78$, básica. La misma fórmula da el pH al que un aminoácido no tiene carga neta ([[Q12.02]]).`]}],
 carrera:[
 {t:'Los metales también son ácidos',p:[
 r`FeCl_{3} $0,10\ud{M}$ tiene pH $1,6$ aproximadamente, más ácido que el vinagre. El Fe^{3+} se rodea de seis aguas ([[Q09.07]]). Tan pequeño y con tanta carga, tira de los electrones del oxígeno, y un H se suelta:`,
