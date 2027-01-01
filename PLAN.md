@@ -403,17 +403,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q11. Analítica e instrumental
 
-- [ ] Q11.01 El proceso analítico y la toma de muestra
-- [ ] Q11.02 Calibración, exactitud y límite de detección
-- [ ] Q11.03 Volumetrías y gravimetrías
-- [ ] Q11.04 Espectrofotometría y ley de Lambert-Beer
-- [ ] Q11.05 Espectroscopia infrarroja
-- [ ] Q11.06 Resonancia magnética nuclear
-- [ ] Q11.07 Espectrometría de masas
-- [ ] Q11.08 Cromatografía
-- [ ] Q11.09 Absorción y emisión atómicas
-- [ ] Q11.10 Métodos electroanalíticos
-- [ ] Q11.11 Elucidación de estructuras
+- [x] Q11.01 El proceso analítico y la toma de muestra
+- [x] Q11.02 Calibración, exactitud y límite de detección
+- [x] Q11.03 Volumetrías y gravimetrías
+- [x] Q11.04 Espectrofotometría y ley de Lambert-Beer
+- [x] Q11.05 Espectroscopia infrarroja
+- [x] Q11.06 Resonancia magnética nuclear
+- [x] Q11.07 Espectrometría de masas
+- [x] Q11.08 Cromatografía
+- [x] Q11.09 Absorción y emisión atómicas
+- [x] Q11.10 Métodos electroanalíticos
+- [x] Q11.11 Elucidación de estructuras
 
 ### Q12. Bioquímica
 
