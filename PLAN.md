@@ -198,31 +198,31 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F13. Física cuántica
 
-- [ ] F13.01 Efecto fotoeléctrico y fotones
-- [ ] F13.02 Dualidad onda-partícula
-- [ ] F13.03 Principio de incertidumbre
-- [ ] F13.04 Ecuación de Schrödinger
-- [ ] F13.05 Pozos, barreras y efecto túnel
-- [ ] F13.06 Oscilador armónico cuántico
-- [ ] F13.07 Operadores, estados y medida
-- [ ] F13.08 Momento angular y espín
-- [ ] F13.09 Átomo de hidrógeno
-- [ ] F13.10 Partículas idénticas y principio de exclusión
-- [ ] F13.11 Métodos aproximados: perturbaciones y variaciones
-- [ ] F13.12 Entrelazamiento y desigualdades de Bell
+- [x] F13.01 Efecto fotoeléctrico y fotones
+- [x] F13.02 Dualidad onda-partícula
+- [x] F13.03 Principio de incertidumbre
+- [x] F13.04 Ecuación de Schrödinger
+- [x] F13.05 Pozos, barreras y efecto túnel
+- [x] F13.06 Oscilador armónico cuántico
+- [x] F13.07 Operadores, estados y medida
+- [x] F13.08 Momento angular y espín
+- [x] F13.09 Átomo de hidrógeno
+- [x] F13.10 Partículas idénticas y principio de exclusión
+- [x] F13.11 Métodos aproximados: perturbaciones y variaciones
+- [x] F13.12 Entrelazamiento y desigualdades de Bell
 
 ### F14. Estado sólido
 
-- [ ] F14.01 Redes cristalinas y celda unidad
-- [ ] F14.02 Red recíproca y difracción de rayos X
-- [ ] F14.03 Enlace y defectos en los sólidos
-- [ ] F14.04 Vibraciones de la red y fonones
-- [ ] F14.05 Electrones libres en metales
-- [ ] F14.06 Teoría de bandas
-- [ ] F14.07 Semiconductores
-- [ ] F14.08 Unión p-n, diodos y transistores
-- [ ] F14.09 Magnetismo en sólidos
-- [ ] F14.10 Superconductividad
+- [x] F14.01 Redes cristalinas y celda unidad
+- [x] F14.02 Red recíproca y difracción de rayos X
+- [x] F14.03 Enlace y defectos en los sólidos
+- [x] F14.04 Vibraciones de la red y fonones
+- [x] F14.05 Electrones libres en metales
+- [x] F14.06 Teoría de bandas
+- [x] F14.07 Semiconductores
+- [x] F14.08 Unión p-n, diodos y transistores
+- [x] F14.09 Magnetismo en sólidos
+- [x] F14.10 Superconductividad
 
 ### F15. Física nuclear y de partículas
 
@@ -403,17 +403,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q11. Analítica e instrumental
 
-- [ ] Q11.01 El proceso analítico y la toma de muestra
-- [ ] Q11.02 Calibración, exactitud y límite de detección
-- [ ] Q11.03 Volumetrías y gravimetrías
-- [ ] Q11.04 Espectrofotometría y ley de Lambert-Beer
-- [ ] Q11.05 Espectroscopia infrarroja
-- [ ] Q11.06 Resonancia magnética nuclear
-- [ ] Q11.07 Espectrometría de masas
-- [ ] Q11.08 Cromatografía
-- [ ] Q11.09 Absorción y emisión atómicas
-- [ ] Q11.10 Métodos electroanalíticos
-- [ ] Q11.11 Elucidación de estructuras
+- [x] Q11.01 El proceso analítico y la toma de muestra
+- [x] Q11.02 Calibración, exactitud y límite de detección
+- [x] Q11.03 Volumetrías y gravimetrías
+- [x] Q11.04 Espectrofotometría y ley de Lambert-Beer
+- [x] Q11.05 Espectroscopia infrarroja
+- [x] Q11.06 Resonancia magnética nuclear
+- [x] Q11.07 Espectrometría de masas
+- [x] Q11.08 Cromatografía
+- [x] Q11.09 Absorción y emisión atómicas
+- [x] Q11.10 Métodos electroanalíticos
+- [x] Q11.11 Elucidación de estructuras
 
 ### Q12. Bioquímica
 
@@ -431,17 +431,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q13. Materiales, ingeniería química y medio ambiente
 
-- [ ] Q13.01 Relación entre estructura y propiedades de los materiales
-- [ ] Q13.02 Cerámicas, vidrios y cementos
-- [ ] Q13.03 Metales y aleaciones
-- [ ] Q13.04 Nanomateriales
-- [ ] Q13.05 Balances de materia y energía
-- [ ] Q13.06 Reactores químicos
-- [ ] Q13.07 Operaciones de separación
-- [ ] Q13.08 Procesos industriales: amoniaco, ácido sulfúrico y refino
-- [ ] Q13.09 Química de la atmósfera
-- [ ] Q13.10 Química del agua y del suelo
-- [ ] Q13.11 Toxicidad, seguridad y química sostenible
+- [x] Q13.01 Relación entre estructura y propiedades de los materiales
+- [x] Q13.02 Cerámicas, vidrios y cementos
+- [x] Q13.03 Metales y aleaciones
+- [x] Q13.04 Nanomateriales
+- [x] Q13.05 Balances de materia y energía
+- [x] Q13.06 Reactores químicos
+- [x] Q13.07 Operaciones de separación
+- [x] Q13.08 Procesos industriales: amoniaco, ácido sulfúrico y refino
+- [x] Q13.09 Química de la atmósfera
+- [x] Q13.10 Química del agua y del suelo
+- [x] Q13.11 Toxicidad, seguridad y química sostenible
 
 ## Biología
 
