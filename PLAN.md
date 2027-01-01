@@ -569,16 +569,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B10. Biología del desarrollo
 
-- [ ] B10.01 Gametos y fecundación
-- [ ] B10.02 Segmentación y gastrulación
-- [ ] B10.03 Ejes corporales y morfógenos
-- [ ] B10.04 Genes Hox y segmentación
-- [ ] B10.05 Neurulación y cresta neural
-- [ ] B10.06 Formación de órganos y extremidades
-- [ ] B10.07 Células madre y diferenciación
-- [ ] B10.08 Desarrollo vegetal
-- [ ] B10.09 Regeneración, metamorfosis y envejecimiento
-- [ ] B10.10 Evolución y desarrollo
+- [x] B10.01 Gametos y fecundación
+- [x] B10.02 Segmentación y gastrulación
+- [x] B10.03 Ejes corporales y morfógenos
+- [x] B10.04 Genes Hox y segmentación
+- [x] B10.05 Neurulación y cresta neural
+- [x] B10.06 Formación de órganos y extremidades
+- [x] B10.07 Células madre y diferenciación
+- [x] B10.08 Desarrollo vegetal
+- [x] B10.09 Regeneración, metamorfosis y envejecimiento
+- [x] B10.10 Evolución y desarrollo
 
 ### B11. Fisiología humana, animal y vegetal
 
