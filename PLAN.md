@@ -431,17 +431,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q13. Materiales, ingeniería química y medio ambiente
 
-- [ ] Q13.01 Relación entre estructura y propiedades de los materiales
-- [ ] Q13.02 Cerámicas, vidrios y cementos
-- [ ] Q13.03 Metales y aleaciones
-- [ ] Q13.04 Nanomateriales
-- [ ] Q13.05 Balances de materia y energía
-- [ ] Q13.06 Reactores químicos
-- [ ] Q13.07 Operaciones de separación
-- [ ] Q13.08 Procesos industriales: amoniaco, ácido sulfúrico y refino
-- [ ] Q13.09 Química de la atmósfera
-- [ ] Q13.10 Química del agua y del suelo
-- [ ] Q13.11 Toxicidad, seguridad y química sostenible
+- [x] Q13.01 Relación entre estructura y propiedades de los materiales
+- [x] Q13.02 Cerámicas, vidrios y cementos
+- [x] Q13.03 Metales y aleaciones
+- [x] Q13.04 Nanomateriales
+- [x] Q13.05 Balances de materia y energía
+- [x] Q13.06 Reactores químicos
+- [x] Q13.07 Operaciones de separación
+- [x] Q13.08 Procesos industriales: amoniaco, ácido sulfúrico y refino
+- [x] Q13.09 Química de la atmósfera
+- [x] Q13.10 Química del agua y del suelo
+- [x] Q13.11 Toxicidad, seguridad y química sostenible
 
 ## Biología
 
