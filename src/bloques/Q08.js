@@ -24,7 +24,7 @@ r`Un trozo de cinc en una disolución azul de sulfato de cobre se cubre de un po
 r`El que se oxida hace que el otro se reduzca: el cinc es el **reductor**. El Cu^{2+} es el **oxidante**. Los nombres se cruzan y confunden a todo el mundo al principio. Ayuda pensar en un prestamista: da dinero y por eso se queda con menos.`,
 r`El nombre viene del oxígeno, que es un ladrón de electrones muy eficaz. Pero no hace falta oxígeno: el cloro también oxida.`]},
 {t:'El número de oxidación',p:[
-r`Es la carga que tendría un átomo si cada electrón compartido fuera entero para el más electronegativo ([[Q02.06]]). Reglas, por orden de prioridad:`,
+r`Es la carga que tendría un átomo si cada electrón compartido fuera entero para el más electronegativo ([[Q02.05]]). Reglas, por orden de prioridad:`,
 {pasos:[
 ['Elemento solo','Cero: Fe, O_{2}, S_{8}.'],
 ['Ion de un átomo','Su carga: Na^{+} es +1.'],
