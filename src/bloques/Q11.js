@@ -374,7 +374,7 @@ carrera:[
 {t:'Calcular la posición',p:[
 {f:r`\tilde\nu=\frac{1}{2\pi c}\sqrt{\frac k\mu}=130,3\sqrt{\frac{k}{\mu}}`},
 r`con $k$ en N/m y $\mu$ en g/mol. Valores típicos: $500$ para un enlace sencillo, $1000$ para uno doble y $1500$ para uno triple. Para C–H: $130,3\sqrt{\frac{500}{0,923}}=3030\ud{cm^{-1}}$. Cambiar H por D divide entre $1,36$: aparece a $2225$, donde no suele haber nada. Es la manera de marcar un enlace y seguirlo.`,
-r`El muelle real no es perfecto. Con más energía los escalones se juntan, hasta que se rompe ([[Q03.03]]). Por eso el primer **sobretono** cae un poco por debajo del doble. Los sobretonos de O–H y C–H, débiles, forman el **infrarrojo cercano**: atraviesa un saco de grano y permite medir sin moler.`]},
+r`El muelle real no es perfecto. Con más energía los escalones se juntan, hasta que se rompe ([[Q03.01]]). Por eso el primer **sobretono** cae un poco por debajo del doble. Los sobretonos de O–H y C–H, débiles, forman el **infrarrojo cercano**: atraviesa un saco de grano y permite medir sin moler.`]},
 {t:'Contar vibraciones',p:[
 r`$N$ átomos tienen $3N$ movimientos. Tres son desplazarse y tres, girar (dos si es lineal). Quedan $3N-6$ vibraciones, o $3N-5$. El agua, $3$; el CO_{2}, $4$; el benceno, $30$, de las que se ven $4$ en el infrarrojo. El resto son simétricas o coinciden.`,
 r`En el CO_{2}, el estiramiento simétrico no cambia el dipolo y no absorbe. El antisimétrico ($2349$) y el doblado ($667$), sí. El de $667$ cae justo donde la Tierra emite más calor.`]},
@@ -682,7 +682,7 @@ minutos:50,
 pregunta:'¿Por qué la sal que salta a la llama de la cocina la pone amarilla?',
 clave:r`Porque el calor sube un electrón del sodio a un escalón más alto y, al caer, devuelve luz de $589\ud{nm}$: amarilla y solo de ese color. Cada metal tiene los suyos. Si se mira la luz que **emiten** sus átomos calientes, o la que **absorben**, se sabe qué metales hay y cuánto de cada uno. Así se busca plomo en un juguete o hierro en la sangre.`,
 objetivos:['Distinguir absorción, emisión y masas con plasma.','Calcular la fracción de átomos excitados.','Reconocer y corregir interferencias.','Elegir la técnica según el límite necesario.'],
-requiere:['Q01.05','Q11.03','Q11.04'],
+requiere:['Q01.08','Q11.03','Q11.04'],
 abre:['Q13.10'],
 matematicas:[
 {t:'Cuántos átomos hay arriba',p:[
@@ -692,7 +692,7 @@ base:[
 {t:'Fuegos artificiales en el laboratorio',p:[
 r`Moja un alambre limpio en una sal y acércalo a una llama azul:`,
 {tabla:{cab:['Metal','Color de la llama'],filas:[['Litio','Rojo carmín'],['Sodio','Amarillo fuerte'],['Potasio','Lila'],['Calcio','Rojo anaranjado'],['Estroncio','Rojo vivo'],['Bario','Verde manzana'],['Cobre','Verde azulado']]}},
-r`Es lo mismo que colorea los cohetes de una verbena. Cada color son unas pocas rayas muy finas, porque en un átomo suelto los escalones están bien marcados ([[Q01.05]]). En una molécula, en cambio, se ven bandas anchas.`]},
+r`Es lo mismo que colorea los cohetes de una verbena. Cada color son unas pocas rayas muy finas, porque en un átomo suelto los escalones están bien marcados ([[Q01.03]]). En una molécula, en cambio, se ven bandas anchas.`]},
 {t:'Absorber: la sombra de un metal',p:[
 r`También se puede hacer al revés. Se pasa luz del color exacto del plomo por una llama en la que se pulveriza la muestra. Los átomos de plomo de la llama se quedan con parte de esa luz. Cuanta más falta, más plomo hay: es la ley de Lambert y Beer con átomos en lugar de moléculas. Alan Walsh la convirtió en un método de trabajo en los años cincuenta.`,
 r`Estas técnicas dicen **cuánto metal** hay en total, pero no en qué forma estaba. Al calentar a miles de grados, todo se rompe en átomos sueltos.`]}],
@@ -761,7 +761,7 @@ minutos:55,
 pregunta:'¿Cómo mide el azúcar una tira de plástico con una gota de sangre?',
 clave:r`La tira lleva una **enzima** que solo reconoce la glucosa. Le quita dos electrones y los entrega a un electrodo. El aparato cuenta esa corriente: más glucosa, más electrones. Un método **electroanalítico** convierte una concentración en un voltaje o en una corriente, que son las cosas más fáciles de medir que hay. Por eso caben en el bolsillo.`,
 objetivos:['Calcular concentraciones con la ecuación de Nernst.','Explicar cómo funciona un electrodo de pH y sus errores.','Usar Faraday y Cottrell.','Comparar las técnicas.'],
-requiere:['Q08.07','Q08.08','Q11.02'],
+requiere:['Q08.05','Q08.10','Q11.02'],
 abre:['Q13.10'],
 matematicas:[
 {t:'Una recta con logaritmos',p:[
@@ -879,7 +879,7 @@ carrera:[
 r`Con más de unos diez carbonos se usan los mapas del [[Q11.06]]. **HSQC** empareja cada C con sus H. **COSY** sigue la cadena de vecino en vecino. **HMBC** salta a dos o tres enlaces y cruza lo que no tiene hidrógeno, como un C=O o un oxígeno. **NOESY** decide el lado. El espectro **DEPT** separa además CH_{3}, CH_{2} y CH.`]},
 {t:'Equivocarse con buenos datos',p:[
 r`La **estricnina** costó a Robert Robinson cuarenta años de degradaciones hasta 1946. Hoy es una práctica de una tarde. Aun así, cada año se corrigen decenas de estructuras publicadas. Lo que más falla: el lugar de un nitrógeno o un oxígeno (sin H que lo delate) y la mano de un centro.`,
-r`Las defensas son tres. Calcular el espectro de carbono de cada candidato con química cuántica ([[Q03.06]]) y ver cuál se acerca más: un error medio de $2\ud{ppm}$ es bueno. **Sintetizar** la molécula propuesta y comparar. Y los rayos X, el juez final, que con la dispersión anómala dan hasta la mano ([[Q05.05]]).`,
+r`Las defensas son tres. Calcular el espectro de carbono de cada candidato con química cuántica ([[Q06.11]]) y ver cuál se acerca más: un error medio de $2\ud{ppm}$ es bueno. **Sintetizar** la molécula propuesta y comparar. Y los rayos X, el juez final, que con la dispersión anómala dan hasta la mano ([[Q04.05]]).`,
 r`Desde 2018, la **difracción de electrones** resuelve cristalitos de una micra: un polvo que antes no servía. Y para las proteínas que no cristalizan está la criomicroscopia.`]},
 {t:'Buscar sin saber qué',p:[
 r`En un agua de río hay miles de masas desconocidas. Con masa exacta, patrón de isótopos y trozos se compara contra millones de espectros. El resultado se da con un **nivel de confianza**: desde «solo la masa» hasta «comprobado con un patrón auténtico». Decir el nivel es parte de la respuesta, como decir la incertidumbre de una medida. Así se descubrió en 2020 qué mataba a los salmones del Pacífico: un derivado de un aditivo de los neumáticos, arrastrado por la lluvia.`]},
