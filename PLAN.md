@@ -213,16 +213,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F14. Estado sólido
 
-- [ ] F14.01 Redes cristalinas y celda unidad
-- [ ] F14.02 Red recíproca y difracción de rayos X
-- [ ] F14.03 Enlace y defectos en los sólidos
-- [ ] F14.04 Vibraciones de la red y fonones
-- [ ] F14.05 Electrones libres en metales
-- [ ] F14.06 Teoría de bandas
-- [ ] F14.07 Semiconductores
-- [ ] F14.08 Unión p-n, diodos y transistores
-- [ ] F14.09 Magnetismo en sólidos
-- [ ] F14.10 Superconductividad
+- [x] F14.01 Redes cristalinas y celda unidad
+- [x] F14.02 Red recíproca y difracción de rayos X
+- [x] F14.03 Enlace y defectos en los sólidos
+- [x] F14.04 Vibraciones de la red y fonones
+- [x] F14.05 Electrones libres en metales
+- [x] F14.06 Teoría de bandas
+- [x] F14.07 Semiconductores
+- [x] F14.08 Unión p-n, diodos y transistores
+- [x] F14.09 Magnetismo en sólidos
+- [x] F14.10 Superconductividad
 
 ### F15. Física nuclear y de partículas
 
