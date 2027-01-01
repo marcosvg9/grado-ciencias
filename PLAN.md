@@ -91,16 +91,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F05. Mecánica analítica
 
-- [ ] F05.01 Ligaduras y coordenadas generalizadas
-- [ ] F05.02 Principio de D'Alembert
-- [ ] F05.03 Ecuaciones de Lagrange
-- [ ] F05.04 Principio de mínima acción
-- [ ] F05.05 Simetrías y teorema de Noether
-- [ ] F05.06 Fuerzas centrales y problema de dos cuerpos
-- [ ] F05.07 Pequeñas oscilaciones y modos normales
-- [ ] F05.08 Ecuaciones de Hamilton y espacio de fases
-- [ ] F05.09 Transformaciones canónicas y corchetes de Poisson
-- [ ] F05.10 Sistemas no lineales y caos
+- [x] F05.01 Ligaduras y coordenadas generalizadas
+- [x] F05.02 Principio de D'Alembert
+- [x] F05.03 Ecuaciones de Lagrange
+- [x] F05.04 Principio de mínima acción
+- [x] F05.05 Simetrías y teorema de Noether
+- [x] F05.06 Fuerzas centrales y problema de dos cuerpos
+- [x] F05.07 Pequeñas oscilaciones y modos normales
+- [x] F05.08 Ecuaciones de Hamilton y espacio de fases
+- [x] F05.09 Transformaciones canónicas y corchetes de Poisson
+- [x] F05.10 Sistemas no lineales y caos
 
 ### F06. Fluidos
 
@@ -347,16 +347,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q07. Equilibrio, ácidos y bases
 
-- [ ] Q07.01 Equilibrio químico y constante de equilibrio
-- [ ] Q07.02 Cociente de reacción y principio de Le Châtelier
-- [ ] Q07.03 Equilibrio y energía de Gibbs
-- [ ] Q07.04 Ácidos y bases: Arrhenius, Brønsted-Lowry y Lewis
-- [ ] Q07.05 Escala de pH y autoionización del agua
-- [ ] Q07.06 Ácidos y bases débiles
-- [ ] Q07.07 Hidrólisis de sales
-- [ ] Q07.08 Disoluciones reguladoras
-- [ ] Q07.09 Curvas de valoración e indicadores
-- [ ] Q07.10 Equilibrio de solubilidad y equilibrios simultáneos
+- [x] Q07.01 Equilibrio químico y constante de equilibrio
+- [x] Q07.02 Cociente de reacción y principio de Le Châtelier
+- [x] Q07.03 Equilibrio y energía de Gibbs
+- [x] Q07.04 Ácidos y bases: Arrhenius, Brønsted-Lowry y Lewis
+- [x] Q07.05 Escala de pH y autoionización del agua
+- [x] Q07.06 Ácidos y bases débiles
+- [x] Q07.07 Hidrólisis de sales
+- [x] Q07.08 Disoluciones reguladoras
+- [x] Q07.09 Curvas de valoración e indicadores
+- [x] Q07.10 Equilibrio de solubilidad y equilibrios simultáneos
 
 ### Q08. Redox y electroquímica
 
