@@ -131,16 +131,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F08. Física estadística
 
-- [ ] F08.01 Teoría cinética de los gases
-- [ ] F08.02 Distribución de velocidades de Maxwell-Boltzmann
-- [ ] F08.03 Microestados, macroestados y entropía
-- [ ] F08.04 Colectividad microcanónica
-- [ ] F08.05 Colectividad canónica y función de partición
-- [ ] F08.06 Equipartición y capacidades caloríficas
-- [ ] F08.07 Colectividad gran canónica
-- [ ] F08.08 Estadísticas de Fermi-Dirac y Bose-Einstein
-- [ ] F08.09 Radiación del cuerpo negro y gas de fotones
-- [ ] F08.10 Fluctuaciones, movimiento browniano y transiciones de fase
+- [x] F08.01 Teoría cinética de los gases
+- [x] F08.02 Distribución de velocidades de Maxwell-Boltzmann
+- [x] F08.03 Microestados, macroestados y entropía
+- [x] F08.04 Colectividad microcanónica
+- [x] F08.05 Colectividad canónica y función de partición
+- [x] F08.06 Equipartición y capacidades caloríficas
+- [x] F08.07 Colectividad gran canónica
+- [x] F08.08 Estadísticas de Fermi-Dirac y Bose-Einstein
+- [x] F08.09 Radiación del cuerpo negro y gas de fotones
+- [x] F08.10 Fluctuaciones, movimiento browniano y transiciones de fase
 
 ### F09. Ondas y acústica
 
