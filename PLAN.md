@@ -388,32 +388,32 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q10. Orgánica y polímeros
 
-- [ ] Q10.01 El carbono, los grupos funcionales y la nomenclatura
-- [ ] Q10.02 Conformaciones de alcanos y cicloalcanos
-- [ ] Q10.03 Estereoquímica
-- [ ] Q10.04 Efectos electrónicos y mecanismos
-- [ ] Q10.05 Sustitución y eliminación
-- [ ] Q10.06 Alquenos y alquinos: adiciones
-- [ ] Q10.07 Aromaticidad y sustitución aromática
-- [ ] Q10.08 Alcoholes, éteres y epóxidos
-- [ ] Q10.09 Aldehídos y cetonas
-- [ ] Q10.10 Ácidos carboxílicos y derivados
-- [ ] Q10.11 Enolatos y formación de enlaces carbono-carbono
-- [ ] Q10.12 Polímeros
+- [x] Q10.01 El carbono, los grupos funcionales y la nomenclatura
+- [x] Q10.02 Conformaciones de alcanos y cicloalcanos
+- [x] Q10.03 Estereoquímica
+- [x] Q10.04 Efectos electrónicos y mecanismos
+- [x] Q10.05 Sustitución y eliminación
+- [x] Q10.06 Alquenos y alquinos: adiciones
+- [x] Q10.07 Aromaticidad y sustitución aromática
+- [x] Q10.08 Alcoholes, éteres y epóxidos
+- [x] Q10.09 Aldehídos y cetonas
+- [x] Q10.10 Ácidos carboxílicos y derivados
+- [x] Q10.11 Enolatos y formación de enlaces carbono-carbono
+- [x] Q10.12 Polímeros
 
 ### Q11. Analítica e instrumental
 
-- [ ] Q11.01 El proceso analítico y la toma de muestra
-- [ ] Q11.02 Calibración, exactitud y límite de detección
-- [ ] Q11.03 Volumetrías y gravimetrías
-- [ ] Q11.04 Espectrofotometría y ley de Lambert-Beer
-- [ ] Q11.05 Espectroscopia infrarroja
-- [ ] Q11.06 Resonancia magnética nuclear
-- [ ] Q11.07 Espectrometría de masas
-- [ ] Q11.08 Cromatografía
-- [ ] Q11.09 Absorción y emisión atómicas
-- [ ] Q11.10 Métodos electroanalíticos
-- [ ] Q11.11 Elucidación de estructuras
+- [x] Q11.01 El proceso analítico y la toma de muestra
+- [x] Q11.02 Calibración, exactitud y límite de detección
+- [x] Q11.03 Volumetrías y gravimetrías
+- [x] Q11.04 Espectrofotometría y ley de Lambert-Beer
+- [x] Q11.05 Espectroscopia infrarroja
+- [x] Q11.06 Resonancia magnética nuclear
+- [x] Q11.07 Espectrometría de masas
+- [x] Q11.08 Cromatografía
+- [x] Q11.09 Absorción y emisión atómicas
+- [x] Q11.10 Métodos electroanalíticos
+- [x] Q11.11 Elucidación de estructuras
 
 ### Q12. Bioquímica
 
@@ -569,16 +569,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B10. Biología del desarrollo
 
-- [ ] B10.01 Gametos y fecundación
-- [ ] B10.02 Segmentación y gastrulación
-- [ ] B10.03 Ejes corporales y morfógenos
-- [ ] B10.04 Genes Hox y segmentación
-- [ ] B10.05 Neurulación y cresta neural
-- [ ] B10.06 Formación de órganos y extremidades
-- [ ] B10.07 Células madre y diferenciación
-- [ ] B10.08 Desarrollo vegetal
-- [ ] B10.09 Regeneración, metamorfosis y envejecimiento
-- [ ] B10.10 Evolución y desarrollo
+- [x] B10.01 Gametos y fecundación
+- [x] B10.02 Segmentación y gastrulación
+- [x] B10.03 Ejes corporales y morfógenos
+- [x] B10.04 Genes Hox y segmentación
+- [x] B10.05 Neurulación y cresta neural
+- [x] B10.06 Formación de órganos y extremidades
+- [x] B10.07 Células madre y diferenciación
+- [x] B10.08 Desarrollo vegetal
+- [x] B10.09 Regeneración, metamorfosis y envejecimiento
+- [x] B10.10 Evolución y desarrollo
 
 ### B11. Fisiología humana, animal y vegetal
 
