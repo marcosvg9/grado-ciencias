@@ -555,17 +555,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B09. Zoología
 
-- [ ] B09.01 Origen y planes corporales de los animales
-- [ ] B09.02 Poríferos y cnidarios
-- [ ] B09.03 Platelmintos, anélidos y moluscos
-- [ ] B09.04 Nematodos y artrópodos
-- [ ] B09.05 Equinodermos y origen de los cordados
-- [ ] B09.06 Peces
-- [ ] B09.07 Anfibios y reptiles
-- [ ] B09.08 Aves
-- [ ] B09.09 Mamíferos
-- [ ] B09.10 Comportamiento animal
-- [ ] B09.11 Fauna ibérica y conservación
+- [x] B09.01 Origen y planes corporales de los animales
+- [x] B09.02 Poríferos y cnidarios
+- [x] B09.03 Platelmintos, anélidos y moluscos
+- [x] B09.04 Nematodos y artrópodos
+- [x] B09.05 Equinodermos y origen de los cordados
+- [x] B09.06 Peces
+- [x] B09.07 Anfibios y reptiles
+- [x] B09.08 Aves
+- [x] B09.09 Mamíferos
+- [x] B09.10 Comportamiento animal
+- [x] B09.11 Fauna ibérica y conservación
 
 ### B10. Biología del desarrollo
 
