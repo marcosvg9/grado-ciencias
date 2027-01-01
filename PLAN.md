@@ -360,16 +360,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q08. Redox y electroquímica
 
-- [ ] Q08.01 Oxidación, reducción y número de oxidación
-- [ ] Q08.02 Ajuste de ecuaciones redox
-- [ ] Q08.03 Pilas galvánicas
-- [ ] Q08.04 Potenciales estándar
-- [ ] Q08.05 Ecuación de Nernst
-- [ ] Q08.06 Electrólisis y leyes de Faraday
-- [ ] Q08.07 Baterías y pilas de combustible
-- [ ] Q08.08 Corrosión y protección
-- [ ] Q08.09 Diagramas de Latimer, Frost y Pourbaix
-- [ ] Q08.10 Cinética electroquímica y voltamperometría
+- [x] Q08.01 Oxidación, reducción y número de oxidación
+- [x] Q08.02 Ajuste de ecuaciones redox
+- [x] Q08.03 Pilas galvánicas
+- [x] Q08.04 Potenciales estándar
+- [x] Q08.05 Ecuación de Nernst
+- [x] Q08.06 Electrólisis y leyes de Faraday
+- [x] Q08.07 Baterías y pilas de combustible
+- [x] Q08.08 Corrosión y protección
+- [x] Q08.09 Diagramas de Latimer, Frost y Pourbaix
+- [x] Q08.10 Cinética electroquímica y voltamperometría
 
 ### Q09. Inorgánica y coordinación
 
