@@ -226,16 +226,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F15. Física nuclear y de partículas
 
-- [ ] F15.01 El núcleo: tamaño, masa y energía de enlace
-- [ ] F15.02 Radiactividad y ley de desintegración
-- [ ] F15.03 Desintegraciones alfa, beta y gamma
-- [ ] F15.04 Modelos nucleares
-- [ ] F15.05 Reacciones nucleares y sección eficaz
-- [ ] F15.06 Fisión, fusión y reactores
-- [ ] F15.07 Radiación, dosis y protección
-- [ ] F15.08 Aceleradores y detectores
-- [ ] F15.09 Modelo estándar: quarks y leptones
-- [ ] F15.10 Interacciones, simetrías y bosón de Higgs
+- [x] F15.01 El núcleo: tamaño, masa y energía de enlace
+- [x] F15.02 Radiactividad y ley de desintegración
+- [x] F15.03 Desintegraciones alfa, beta y gamma
+- [x] F15.04 Modelos nucleares
+- [x] F15.05 Reacciones nucleares y sección eficaz
+- [x] F15.06 Fisión, fusión y reactores
+- [x] F15.07 Radiación, dosis y protección
+- [x] F15.08 Aceleradores y detectores
+- [x] F15.09 Modelo estándar: quarks y leptones
+- [x] F15.10 Interacciones, simetrías y bosón de Higgs
 
 ### F16. Astrofísica y cosmología
 
