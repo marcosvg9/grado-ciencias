@@ -9,6 +9,6 @@ export default (labs,assert)=>{
   const v=labs.valoracion.modelo
   cerca(v.pH([4.745],.1,0),2.88,.01,'inicio');cerca(v.pH([4.745],.1,12.5),4.745,.01,'mitad');cerca(v.pH([4.745],.1,25),8.72,.01,'equivalencia')
   cerca(v.pH([-7],.1,25),7,.01,'fuerte');cerca(v.pH([-7],.1,24.9),3.7,.01,'casi');cerca(v.pH([4.745],.1,30),12-Math.log10(55/50),.02,'exceso')
-  const b=labs.tampon.modelo
+  const b=labs['tampon-quimico'].modelo
   cerca(b.pH(4.76,.1,.1,0),4.76,.001,'partes iguales');cerca(b.pH(4.76,.1,.1,.02),4.58,.01,'golpe');cerca(b.agua(.02),1.7,.01,'agua');cerca(b.agua(0),7,1e-6,'neutra')
 }

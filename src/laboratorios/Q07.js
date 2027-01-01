@@ -67,7 +67,7 @@ const tampon={
   pH(pK,nA,nHA,n,V=1){const K=10**-pK,C=(nA+nHA)/V,carga=(nA-n)/V;return biseccionPH(h=>carga+h-1e-14/h-C*K/(K+h))},
   agua:(n,V=1)=>biseccionPH(h=>-n/V+h-1e-14/h)
 }
-laboratorio('tampon',{
+laboratorio('tampon-quimico',{
   titulo:'Rompe un tampón',
   texto:'Un litro de tampón recibe ácido o base fuertes. Compara su pH con el de un litro de agua pura. Hacia la izquierda se añade HCl y hacia la derecha, NaOH.',
   fichas:['Q07.08'],
