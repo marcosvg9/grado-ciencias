@@ -347,16 +347,16 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### Q07. Equilibrio, ácidos y bases
 
-- [ ] Q07.01 Equilibrio químico y constante de equilibrio
-- [ ] Q07.02 Cociente de reacción y principio de Le Châtelier
-- [ ] Q07.03 Equilibrio y energía de Gibbs
-- [ ] Q07.04 Ácidos y bases: Arrhenius, Brønsted-Lowry y Lewis
-- [ ] Q07.05 Escala de pH y autoionización del agua
-- [ ] Q07.06 Ácidos y bases débiles
-- [ ] Q07.07 Hidrólisis de sales
-- [ ] Q07.08 Disoluciones reguladoras
-- [ ] Q07.09 Curvas de valoración e indicadores
-- [ ] Q07.10 Equilibrio de solubilidad y equilibrios simultáneos
+- [x] Q07.01 Equilibrio químico y constante de equilibrio
+- [x] Q07.02 Cociente de reacción y principio de Le Châtelier
+- [x] Q07.03 Equilibrio y energía de Gibbs
+- [x] Q07.04 Ácidos y bases: Arrhenius, Brønsted-Lowry y Lewis
+- [x] Q07.05 Escala de pH y autoionización del agua
+- [x] Q07.06 Ácidos y bases débiles
+- [x] Q07.07 Hidrólisis de sales
+- [x] Q07.08 Disoluciones reguladoras
+- [x] Q07.09 Curvas de valoración e indicadores
+- [x] Q07.10 Equilibrio de solubilidad y equilibrios simultáneos
 
 ### Q08. Redox y electroquímica
 
