@@ -582,18 +582,18 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B11. Fisiología humana, animal y vegetal
 
-- [ ] B11.01 Homeostasis y medio interno
-- [ ] B11.02 Sistema endocrino
-- [ ] B11.03 Músculo y movimiento
-- [ ] B11.04 Corazón y circulación
-- [ ] B11.05 Respiración y transporte de gases
-- [ ] B11.06 Riñón y equilibrio hídrico
-- [ ] B11.07 Digestión y nutrición
-- [ ] B11.08 Reproducción humana
-- [ ] B11.09 Fisiología animal comparada
-- [ ] B11.10 Agua, transporte y nutrición en las plantas
-- [ ] B11.11 Hormonas y respuestas de las plantas
-- [ ] B11.12 Fisiología del ejercicio y termorregulación
+- [x] B11.01 Homeostasis y medio interno
+- [x] B11.02 Sistema endocrino
+- [x] B11.03 Músculo y movimiento
+- [x] B11.04 Corazón y circulación
+- [x] B11.05 Respiración y transporte de gases
+- [x] B11.06 Riñón y equilibrio hídrico
+- [x] B11.07 Digestión y nutrición
+- [x] B11.08 Reproducción humana
+- [x] B11.09 Fisiología animal comparada
+- [x] B11.10 Agua, transporte y nutrición en las plantas
+- [x] B11.11 Hormonas y respuestas de las plantas
+- [x] B11.12 Fisiología del ejercicio y termorregulación
 
 ### B12. Neurociencia
 
