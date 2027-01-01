@@ -198,18 +198,18 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F13. Física cuántica
 
-- [ ] F13.01 Efecto fotoeléctrico y fotones
-- [ ] F13.02 Dualidad onda-partícula
-- [ ] F13.03 Principio de incertidumbre
-- [ ] F13.04 Ecuación de Schrödinger
-- [ ] F13.05 Pozos, barreras y efecto túnel
-- [ ] F13.06 Oscilador armónico cuántico
-- [ ] F13.07 Operadores, estados y medida
-- [ ] F13.08 Momento angular y espín
-- [ ] F13.09 Átomo de hidrógeno
-- [ ] F13.10 Partículas idénticas y principio de exclusión
-- [ ] F13.11 Métodos aproximados: perturbaciones y variaciones
-- [ ] F13.12 Entrelazamiento y desigualdades de Bell
+- [x] F13.01 Efecto fotoeléctrico y fotones
+- [x] F13.02 Dualidad onda-partícula
+- [x] F13.03 Principio de incertidumbre
+- [x] F13.04 Ecuación de Schrödinger
+- [x] F13.05 Pozos, barreras y efecto túnel
+- [x] F13.06 Oscilador armónico cuántico
+- [x] F13.07 Operadores, estados y medida
+- [x] F13.08 Momento angular y espín
+- [x] F13.09 Átomo de hidrógeno
+- [x] F13.10 Partículas idénticas y principio de exclusión
+- [x] F13.11 Métodos aproximados: perturbaciones y variaciones
+- [x] F13.12 Entrelazamiento y desigualdades de Bell
 
 ### F14. Estado sólido
 
