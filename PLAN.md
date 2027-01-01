@@ -226,29 +226,29 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### F15. Física nuclear y de partículas
 
-- [ ] F15.01 El núcleo: tamaño, masa y energía de enlace
-- [ ] F15.02 Radiactividad y ley de desintegración
-- [ ] F15.03 Desintegraciones alfa, beta y gamma
-- [ ] F15.04 Modelos nucleares
-- [ ] F15.05 Reacciones nucleares y sección eficaz
-- [ ] F15.06 Fisión, fusión y reactores
-- [ ] F15.07 Radiación, dosis y protección
-- [ ] F15.08 Aceleradores y detectores
-- [ ] F15.09 Modelo estándar: quarks y leptones
-- [ ] F15.10 Interacciones, simetrías y bosón de Higgs
+- [x] F15.01 El núcleo: tamaño, masa y energía de enlace
+- [x] F15.02 Radiactividad y ley de desintegración
+- [x] F15.03 Desintegraciones alfa, beta y gamma
+- [x] F15.04 Modelos nucleares
+- [x] F15.05 Reacciones nucleares y sección eficaz
+- [x] F15.06 Fisión, fusión y reactores
+- [x] F15.07 Radiación, dosis y protección
+- [x] F15.08 Aceleradores y detectores
+- [x] F15.09 Modelo estándar: quarks y leptones
+- [x] F15.10 Interacciones, simetrías y bosón de Higgs
 
 ### F16. Astrofísica y cosmología
 
-- [ ] F16.01 Distancias, magnitudes y coordenadas en el cielo
-- [ ] F16.02 Radiación estelar y diagrama de Hertzsprung-Russell
-- [ ] F16.03 Estructura y energía de las estrellas
-- [ ] F16.04 Nacimiento y evolución estelar
-- [ ] F16.05 Enanas blancas, estrellas de neutrones y agujeros negros
-- [ ] F16.06 Sistema solar y exoplanetas
-- [ ] F16.07 La Vía Láctea y las galaxias
-- [ ] F16.08 Expansión del universo y ley de Hubble-Lemaître
-- [ ] F16.09 Big Bang, nucleosíntesis y fondo de microondas
-- [ ] F16.10 Materia oscura y energía oscura
+- [x] F16.01 Distancias, magnitudes y coordenadas en el cielo
+- [x] F16.02 Radiación estelar y diagrama de Hertzsprung-Russell
+- [x] F16.03 Estructura y energía de las estrellas
+- [x] F16.04 Nacimiento y evolución estelar
+- [x] F16.05 Enanas blancas, estrellas de neutrones y agujeros negros
+- [x] F16.06 Sistema solar y exoplanetas
+- [x] F16.07 La Vía Láctea y las galaxias
+- [x] F16.08 Expansión del universo y ley de Hubble-Lemaître
+- [x] F16.09 Big Bang, nucleosíntesis y fondo de microondas
+- [x] F16.10 Materia oscura y energía oscura
 
 ### F17. Técnicas experimentales
 
