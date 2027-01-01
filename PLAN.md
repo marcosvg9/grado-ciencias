@@ -597,17 +597,17 @@ Algunos contenidos podrían ir en varios bloques. Cada uno se desarrolla en un s
 
 ### B12. Neurociencia
 
-- [ ] B12.01 Neuronas y glía
-- [ ] B12.02 Potencial de reposo
-- [ ] B12.03 Potencial de acción
-- [ ] B12.04 Sinapsis y neurotransmisores
-- [ ] B12.05 Anatomía del sistema nervioso
-- [ ] B12.06 Sentidos: visión y audición
-- [ ] B12.07 Tacto, dolor, olfato y gusto
-- [ ] B12.08 Control del movimiento
-- [ ] B12.09 Aprendizaje y memoria
-- [ ] B12.10 Sueño, emoción y conducta
-- [ ] B12.11 Métodos para estudiar el cerebro
+- [x] B12.01 Neuronas y glía
+- [x] B12.02 Potencial de reposo
+- [x] B12.03 Potencial de acción
+- [x] B12.04 Sinapsis y neurotransmisores
+- [x] B12.05 Anatomía del sistema nervioso
+- [x] B12.06 Sentidos: visión y audición
+- [x] B12.07 Tacto, dolor, olfato y gusto
+- [x] B12.08 Control del movimiento
+- [x] B12.09 Aprendizaje y memoria
+- [x] B12.10 Sueño, emoción y conducta
+- [x] B12.11 Métodos para estudiar el cerebro
 
 ### B13. Salud y enfermedad
 
